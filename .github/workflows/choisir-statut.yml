@@ -455,6 +455,7 @@ on:
           - "🟢 Vert — Disponible / test"
           - "⚪ Gris — Stable pour le moment"
           - "🟤 Marron — Usage personnel (réservé au créateur)"
+          - "⚫ Noir — Sortie à venir"
           - "🔴 Rouge — Indisponible"
           - "⚙️ Automatique — Choix automatique"
 

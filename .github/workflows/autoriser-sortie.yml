@@ -1,0 +1,60 @@
+name: Autoriser une sortie planifiée
+run-name: "🔓 Autorisation — ${{ inputs.application }}"
+on:
+  workflow_dispatch:
+    inputs:
+      application:
+        description: "Identifiant de l'application dont la période de sortie a commencé"
+        required: true
+        type: string
+      statut:
+        description: "Choisir la diffusion autorisée après contrôle de la date"
+        required: true
+        type: choice
+        default: "🩷 Rose — Disponible uniquement sur GitHub"
+        options:
+          - "🩷 Rose — Disponible uniquement sur GitHub"
+          - "🔵 Bleu — Développement actif"
+          - "🟢 Vert — Disponible / test"
+          - "⚪ Gris — Stable pour le moment"
+
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-public
+  cancel-in-progress: false
+
+jobs:
+  autoriser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Vérifier la période et enregistrer l'autorisation explicite
+        env:
+          SORTIE_APP: ${{ inputs.application }}
+          SORTIE_STATUT: ${{ inputs.statut }}
+        run: |
+          set -e
+          python3 scripts/catalog_schedule.py autoriser
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add FICHES_APPLICATIONS.json STATUTS_MANUELS.txt APPLICATIONS_DETECTEES.json APPLICATIONS_SUPPRIMEES.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Autorise une sortie après contrôle de sa période [skip ci]"
+            git push origin HEAD:main
+          fi
+      - name: Actualiser la diffusion des APK existantes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python3 scripts/update_catalog.py
+          git add README.md APPLICATIONS_DETECTEES.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualise le catalogue après autorisation [skip ci]"
+            git push origin HEAD:main
+          fi
+          echo "Autorisation enregistrée. Aucune compilation n'a été lancée." >> "$GITHUB_STEP_SUMMARY"

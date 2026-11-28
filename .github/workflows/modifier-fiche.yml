@@ -13,7 +13,7 @@ on:
         required: false
         type: string
       date_sortie:
-        description: "Date de sortie finale : AAAA-MM-JJ, AAAA-MM ou AAAA. Vide = conserver, - = indéterminée"
+        description: "Date : AAAA-MM-JJ, AAAA-MM ou AAAA. Nouvelle date = verrou public. Vide = conserver, - = indéterminée"
         required: false
         type: string
       type_date:
@@ -49,10 +49,20 @@ jobs:
           FICHE_DATE: ${{ inputs.date_sortie }}
           FICHE_KIND: ${{ inputs.type_date }}
         run: python3 scripts/catalog_metadata.py --app "$FICHE_APP" --kind "$FICHE_KIND"
-      - name: Actualiser uniquement le catalogue (sans modifier les Releases)
+      - name: Enregistrer la fiche avant le contrôle de visibilité
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add FICHES_APPLICATIONS.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Enregistre la fiche et son éventuel verrou de sortie [skip ci]"
+            git push origin HEAD:main
+          fi
+      - name: Actualiser le catalogue et appliquer le verrou si la date a changé
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          CATALOG_METADATA_ONLY: "1"
+          CATALOG_METADATA_ONLY: ${{ inputs.date_sortie == '' && '1' || '0' }}
         run: python3 scripts/update_catalog.py
       - name: Enregistrer la fiche et le catalogue
         run: |
@@ -66,4 +76,4 @@ jobs:
           git add FICHES_APPLICATIONS.json APPLICATIONS_DETECTEES.json README.md
           git commit -m "Met à jour une fiche du catalogue [skip ci]"
           git push origin HEAD:main
-          echo "Fiche mise à jour. Les couleurs et les Releases n'ont pas été modifiées." >> "$GITHUB_STEP_SUMMARY"
+          echo "Fiche mise à jour. Une date renseignée verrouille les téléchargements publics sans modifier la couleur." >> "$GITHUB_STEP_SUMMARY"

@@ -3,7 +3,8 @@ import argparse
 import html
 import json
 import re
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 FILE = Path("FICHES_APPLICATIONS.json")
@@ -36,6 +37,31 @@ def validate_date(value):
         raise ValueError("Date attendue : AAAA-MM-JJ, AAAA-MM ou AAAA.")
 
 
+def today_paris():
+    return datetime.now(ZoneInfo("Europe/Paris")).date()
+
+
+def release_start(value):
+    """Borne minimale de publication, jamais affichée comme date précise."""
+    validate_date(value)
+    suffix = {"4": "-01-01", "7": "-01"}.get(str(len(value)), "")
+    return date.fromisoformat(value + suffix)
+
+
+def release_locked(entry, today=None):
+    if entry.get("publication_verrouillee") is True:
+        return True
+    value = entry.get("sortie")
+    if not value:
+        return False
+    try:
+        start = release_start(value)
+    except (ValueError, TypeError):
+        return True
+    # Une date seule ne vaut PAS autorisation ; même une prévision passée reste bloquée.
+    return start > (today or today_paris()) or entry.get("publication_verrouillee") is not False
+
+
 def format_release(entry):
     value = entry.get("sortie")
     if not value:
@@ -47,6 +73,10 @@ def format_release(entry):
     parts = value.split("-")
     display = "/".join(reversed(parts))
     label = "Prévue" if entry.get("type_date") == "prevue" else "Estimée"
+    if len(parts) == 1:
+        return f"{label} en {display} — date à préciser"
+    if len(parts) == 2:
+        return f"{label} en {display} — jour à préciser"
     return f"{label} : {display}"
 
 
@@ -72,10 +102,14 @@ def update(app, description, release_date, kind):
         if len(entry["description"]) > 280:
             raise ValueError("La description doit faire au maximum 280 caractères.")
     if release_date == "-":
+        # Effacer une annonce ne doit pas ouvrir involontairement un téléchargement.
+        if release_locked(entry):
+            entry["publication_verrouillee"] = True
         entry.update(sortie=None, type_date="indeterminee")
     elif release_date:
         validate_date(release_date)
         entry["sortie"] = release_date
+        entry["publication_verrouillee"] = True
         entry["type_date"] = kind if kind != "conserver" else (
             previous.get("type_date") if previous.get("type_date") in {"estimee", "prevue"} else "estimee"
         )
@@ -90,6 +124,8 @@ def update(app, description, release_date, kind):
         "sortie": entry.get("sortie"),
         "type_date": entry.get("type_date", "indeterminee"),
     }
+    if "publication_verrouillee" in entry:
+        records[app]["publication_verrouillee"] = entry["publication_verrouillee"]
     FILE.write_text(json.dumps(records, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 

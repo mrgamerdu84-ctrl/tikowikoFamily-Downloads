@@ -4,7 +4,7 @@ import os
 import re
 import urllib.request
 from datetime import datetime, timezone
-from catalog_metadata import load_metadata, fields, markdown_text
+from catalog_metadata import load_metadata, fields, markdown_text, release_locked, validate_date
 from catalog_registry import canonical_key, load_registry, add_record, archived_keys, write_registry
 
 METADATA_ONLY = os.environ.get("CATALOG_METADATA_ONLY") == "1"
@@ -165,7 +165,7 @@ def load_manual_statuses():
             app, color = line.split("|", 1)
             app = canonical_key(app)
             color = color.strip().lower()
-            if app and color in {"purple", "cyan", "yellow", "orange", "blue", "pink", "green", "gray", "brown", "red"}:
+            if app and color in {"purple", "cyan", "yellow", "orange", "blue", "pink", "green", "gray", "brown", "black", "red"}:
                 selected[app] = color
     return selected
 
@@ -181,6 +181,7 @@ MANUAL_STATUS_META = {
     "green": ("🟢", "Disponible / test", "Application déclarée disponible en version de test par le créateur.", "green"),
     "gray": ("⚪", "Stable pour le moment", "Application déclarée stable pour le moment par le créateur.", "gray"),
     "brown": ("🟤", "Usage personnel", "Application réservée au créateur ; aucune diffusion publique prévue.", "brown"),
+    "black": ("⚫", "Sortie à venir", "Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation.", "black"),
     "red": ("🔴", "Pas disponible", "Application déclarée indisponible par le créateur.", "red"),
 }
 
@@ -229,7 +230,7 @@ def automatic_status(repo_name, display_name, release, apk, bugfix, stable, stor
     # Un statut manuel choisi dans GitHub Actions est prioritaire.
     if manual in MANUAL_STATUS_META:
         icon, label, reason, key = MANUAL_STATUS_META[manual]
-        if age is not None and key not in ("purple", "cyan", "yellow", "brown", "red"):
+        if age is not None and key not in ("purple", "cyan", "yellow", "brown", "black", "red"):
             reason += f" Dernière mise à jour il y a {age} jour(s)."
         return icon, label, reason, key
 
@@ -369,8 +370,11 @@ for repo_name, display_name in apps.items():
     if canonical_key(repo_name) in archived:
         color_icon, progress_label, reason, color_key = ("🔴", "Pas disponible · en sommeil", "Ancien projet en sommeil. Seul le créateur peut décider de le réactiver.", "red")
 
-    # Les statuts privés, notamment personnel, masquent les APK.
-    sync_app_release_visibility(repo_name, color_key in ("orange", "purple", "cyan", "yellow", "brown", "red"))
+    # Le calendrier verrouille les APK indépendamment de la couleur.
+    entry = APP_METADATA.get(canonical_key(repo_name), {})
+    locked = release_locked(entry)
+    is_archived = canonical_key(repo_name) in archived
+    sync_app_release_visibility(repo_name, locked or color_key in ("orange", "purple", "cyan", "yellow", "brown", "black", "red"))
 
     ts = release_timestamp(release)
     description, planned_release = fields(APP_METADATA, repo_name)
@@ -379,6 +383,9 @@ for repo_name, display_name in apps.items():
     base = {
         "description": description,
         "planned_release": planned_release,
+        "release_target": entry.get("sortie"),
+        "release_locked": locked,
+        "archived": is_archived,
         "name": markdown_text(display_name),
         "app_id": repo_name,
         "status": f"{color_icon} {progress_label}",
@@ -392,7 +399,18 @@ for repo_name, display_name in apps.items():
         "store_url": store_info.get("url") if store_info else None,
     }
 
-    if color_key == "green" and store_info:
+    if color_key == "black" or (locked and color_key != "brown" and not is_archived):
+        rows.append({
+            **base,
+            "date": formatted_date(release.get("published_at") or release.get("updated_at")) if release else "—",
+            "size": "—",
+            "download": "🔒 Sortie verrouillée · aucun téléchargement public",
+            "details": "📅 Disponible uniquement après la période annoncée et l’autorisation du créateur",
+            "downloads": 0,
+            "ready": False,
+            "download_blocked": True,
+        })
+    elif color_key == "green" and store_info:
         rows.append({
             **base,
             "date": formatted_date(release.get("published_at") or release.get("updated_at")) if release else "—",
@@ -493,7 +511,7 @@ for repo_name, display_name in apps.items():
         })
 
 # Mettre en avant : corrections, développement récent, Store, puis stable et indisponible.
-priority = {"cyan": 0, "purple": 1, "yellow": 2, "orange": 3, "blue": 4, "pink": 5, "green": 6, "gray": 7, "brown": 8, "red": 9}
+priority = {"cyan": 0, "purple": 1, "yellow": 2, "orange": 3, "blue": 4, "pink": 5, "green": 6, "gray": 7, "black": 8, "brown": 9, "red": 10}
 rows.sort(key=lambda item: (
     priority.get(item["color_key"], 9),
     -item["updated_ts"],
@@ -506,11 +524,30 @@ reflection_count = sum(1 for row in rows if row["color_key"] == "purple")
 developer_test_count = sum(1 for row in rows if row["color_key"] == "yellow")
 bugfix_count = sum(1 for row in rows if row["color_key"] == "orange")
 active_count = sum(1 for row in rows if row["color_key"] in ("orange", "blue"))
-store_count = sum(1 for row in rows if row["color_key"] == "green" and row["store"])
+store_count = sum(1 for row in rows if row["color_key"] == "green" and row["store"] and row["ready"])
 github_only_count = sum(1 for row in rows if row["color_key"] == "pink" and row["ready"])
 personal_count = sum(1 for row in rows if row["color_key"] == "brown")
+planned_rows = [row for row in rows if not row["archived"] and row["color_key"] != "brown" and (row["release_locked"] or row["color_key"] == "black")]
+planned_count = len(planned_rows)
 unavailable_count = sum(1 for row in rows if row["color_key"] == "red")
 download_total = sum(row["downloads"] for row in rows)
+
+def calendar_lines(items):
+    groups = {}
+    for row in items:
+        value = row["release_target"]
+        try:
+            validate_date(value)
+            year = value[:4]
+        except (ValueError, TypeError):
+            year = "Année à déterminer"
+        groups.setdefault(year, []).append(row)
+    result = []
+    for year in sorted(groups, key=lambda y: (not y.isdigit(), y)):
+        result.extend(["", f"### {year}", ""])
+        for row in sorted(groups[year], key=lambda r: (r["release_target"] or "", r["name"].lower())):
+            result.append(f"- {row['status']} **{row['name']}** — {row['planned_release']} · 🔒 Non téléchargeable")
+    return result or ["_Aucune sortie prévisionnelle annoncée actuellement._"]
 
 catalog = [
     '<div align="center">',
@@ -534,11 +571,11 @@ catalog = [
     '>',
     '> 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.',
     '',
-    f'**{len(rows)} projets référencés · {lovable_count} passés par Lovable à vérifier · {reflection_count} en réflexion · {developer_test_count} en test développeur · {active_count} en développement actuel · {bugfix_count} en correction · {store_count} sur Google Play Test · {github_only_count} disponibles uniquement sur GitHub · {personal_count} usage personnel · {unavailable_count} indisponibles · {download_total} téléchargements APK**',
+    f'**{len(rows)} projets référencés · {lovable_count} passés par Lovable à vérifier · {reflection_count} en réflexion · {developer_test_count} en test développeur · {active_count} en développement actuel · {bugfix_count} en correction · {store_count} sur Google Play Test · {github_only_count} disponibles uniquement sur GitHub · {planned_count} sorties à venir · {personal_count} usage personnel · {unavailable_count} indisponibles · {download_total} téléchargements APK**',
     '',
     '> ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.',
     '>',
-    '> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🟤 Usage personnel · 🔴 Indisponible.',
+    '> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🟤 Usage personnel · ⚫ Sortie à venir · 🔴 Indisponible.',
     '>',
     '> Les nouveaux jeux sont 🔴 non disponibles tant que le créateur n’a pas autorisé leur publication ; les choix manuels restent prioritaires. Les anciens projets supprimés restent visibles en rouge, en sommeil, jusqu’à une décision du créateur.',
     '>',
@@ -564,6 +601,12 @@ catalog = [
     '',
     *([f"- **{row['name']}** — réservé au créateur, aucune diffusion publique prévue." for row in rows if row['color_key'] == 'brown'] or ['_Aucune application déclarée personnelle actuellement._']),
     '',
+    '## 📅 Calendrier des sorties prévues ou estimées',
+    '',
+    '> Les années et les mois sans jour précis sont des périodes indicatives. Toutes les APK de ces projets restent privées, quelle que soit leur couleur de développement, jusqu’à la période annoncée et l’autorisation explicite du créateur. Aucune publication automatique.',
+    '',
+    *calendar_lines(planned_rows),
+    '',
     '## 🔥 Développement actuel',
     '',
     *([f"- {row['status']} **{row['name']}** — {row['description']} · Sortie : {row['planned_release']} · mise à jour {row['date']}" for row in rows if row["color_key"] in ("orange", "blue")] or ["_Aucun développement récent détecté._"]),
@@ -572,7 +615,7 @@ catalog = [
     '',
     '## 🟢 Applications sur Google Play',
     '',
-    *([f"- **{row['name']}** — [▶️ Ouvrir la version test sur Google Play]({row['store_url']})" for row in rows if row["color_key"] == "green" and row["store_url"]] or ["_Aucune application Store signalée actuellement._"]),
+    *([f"- **{row['name']}** — [▶️ Ouvrir la version test sur Google Play]({row['store_url']})" for row in rows if row["color_key"] == "green" and row["store_url"] and row["ready"]] or ["_Aucune application Store signalée actuellement._"]),
     '',
     '## 🩷 Applications disponibles uniquement sur GitHub',
     '',
@@ -595,6 +638,7 @@ catalog = [
     '- 🟢 **Vert — Google Play / test** : réservé à la version de test Google Play lorsque sa fiche Store est renseignée.',
     '- ⚪ **Gris — Stable pour le moment** : une APK existe mais aucune activité récente n’est détectée.',
     '- 🟤 **Marron — Usage personnel** : application réservée au créateur. Les APK restent en brouillon privé et aucune sortie publique n’est prévue. Ce statut doit être choisi manuellement.',
+    '- ⚫ **Noir — Sortie à venir** : projet annoncé avec date estimée ou prévue, non téléchargeable. Le verrou de sortie persiste même si le projet change de couleur ; publication uniquement sur autorisation après la période annoncée.',
     '- 🔴 **Rouge — Pas disponible** : aucune APK publique n’est disponible dans Download.',
     '',
     'Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été choisie.',
@@ -638,6 +682,8 @@ catalog += [
     'Le Builder détecte régulièrement les projets anciens et nouveaux, même sans APK. Aucun projet détecté ne disparaît automatiquement du catalogue. Les identifiants sous les noms servent aussi au champ applications_libres.',
     '',
     'Pour réactiver un projet en sommeil, choisir volontairement une couleur différente du rouge dans **Actions → Changer le statut de plusieurs applications**. Le statut automatique ne réactive pas une archive et aucune APK supprimée n’est recréée.',
+    '',
+    'Pour annoncer une sortie, utiliser **Actions → Planifier une sortie**. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.',
     '',
     'Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.',
     '',

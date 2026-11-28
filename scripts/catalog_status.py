@@ -14,6 +14,7 @@ COLORS = {
     "🟢 Vert — Disponible / test": "green",
     "⚪ Gris — Stable pour le moment": "gray",
     "🟤 Marron — Usage personnel (réservé au créateur)": "brown",
+    "⚫ Noir — Sortie à venir": "black",
     "🔴 Rouge — Indisponible": "red",
     "⚙️ Automatique — Choix automatique": "auto",
 }

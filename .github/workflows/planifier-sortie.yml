@@ -1,0 +1,68 @@
+name: Planifier une sortie
+run-name: "📅 Prévision — ${{ inputs.application }} · ${{ inputs.date_sortie }}"
+on:
+  workflow_dispatch:
+    inputs:
+      application:
+        description: "Nom exact ou identifiant de l'application"
+        required: true
+        type: string
+      date_sortie:
+        description: "AAAA (ex. 2027), AAAA-MM ou AAAA-MM-JJ. Année seule = date à préciser."
+        required: true
+        type: string
+      type_date:
+        description: "Sortie estimée ou prévue (indicative dans les deux cas)"
+        type: choice
+        required: true
+        default: estimee
+        options:
+          - estimee
+          - prevue
+      description:
+        description: "Description publique facultative (vide = conserver)"
+        type: string
+        required: false
+
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-public
+  cancel-in-progress: false
+
+jobs:
+  planifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Enregistrer l'année ou la date et verrouiller la publication
+        env:
+          SORTIE_APP: ${{ inputs.application }}
+          SORTIE_DATE: ${{ inputs.date_sortie }}
+          SORTIE_TYPE: ${{ inputs.type_date }}
+          SORTIE_DESCRIPTION: ${{ inputs.description }}
+        run: |
+          set -e
+          python3 scripts/catalog_schedule.py planifier
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add FICHES_APPLICATIONS.json STATUTS_MANUELS.txt APPLICATIONS_DETECTEES.json APPLICATIONS_SUPPRIMEES.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Planifie une sortie et verrouille la publication [skip ci]"
+            git push origin HEAD:main
+          fi
+      - name: Masquer les APK et actualiser le calendrier
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python3 scripts/update_catalog.py
+          git add README.md APPLICATIONS_DETECTEES.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualise le calendrier des sorties [skip ci]"
+            git push origin HEAD:main
+          fi
+          echo "Sortie annoncée : APK privée. Aucune compilation ni publication automatique." >> "$GITHUB_STEP_SUMMARY"
