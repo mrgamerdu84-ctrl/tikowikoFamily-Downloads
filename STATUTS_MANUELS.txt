@@ -20,10 +20,15 @@ jackpot-sucr-casino|red
 Grimoix-petit-dragon|red
 la-jungle-de-l-arcade|green
 cantilune|yellow
-ProxYvpn|red
 retro-city-gang|red
 TikowikoMusicV3|red
 super-winner-de-la-fortune|red
 snack-attack-|red
 tikowikocosystme|red
 tikowikodelivery|red
+tikowikointelligent-|brown
+tikowiko-agenda-budg-taire|brown
+divertissement-zen-|brown
+proxyvpn|brown
+tikowiko-anti-virus-|brown
+tikowiko-security|brown
