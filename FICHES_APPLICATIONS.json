@@ -130,9 +130,10 @@
     "type_date": "indeterminee"
   },
   "retro-city-gang": {
-    "description": "Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville.",
-    "sortie": null,
-    "type_date": "indeterminee"
+    "description": "jeux de gang",
+    "publication_verrouillee": true,
+    "sortie": "2027",
+    "type_date": "prevue"
   },
   "smoothincreams": {
     "description": "Projet ludique sur le thème des smoothies et des glaces.",
