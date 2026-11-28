@@ -13,6 +13,7 @@ COLORS = {
     "🩷 Rose — Disponible uniquement sur GitHub": "pink",
     "🟢 Vert — Disponible / test": "green",
     "⚪ Gris — Stable pour le moment": "gray",
+    "🟤 Marron — Usage personnel (réservé au créateur)": "brown",
     "🔴 Rouge — Indisponible": "red",
     "⚙️ Automatique — Choix automatique": "auto",
 }

@@ -1,6 +1,6 @@
 # Statuts manuels choisis par le créateur
 # Format : application|couleur
-# Couleurs : cyan, purple, yellow, orange, blue, pink, green, gray, red
+# Couleurs : cyan, purple, yellow, orange, blue, pink, green, gray, brown, red
 # Pour revenir au calcul automatique, supprime la ligne via le workflow.
 #
 

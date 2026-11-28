@@ -454,6 +454,7 @@ on:
           - "🩷 Rose — Disponible uniquement sur GitHub"
           - "🟢 Vert — Disponible / test"
           - "⚪ Gris — Stable pour le moment"
+          - "🟤 Marron — Usage personnel (réservé au créateur)"
           - "🔴 Rouge — Indisponible"
           - "⚙️ Automatique — Choix automatique"
 

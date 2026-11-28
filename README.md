@@ -19,11 +19,11 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 1 en test développeur · 2 en développement actuel · 2 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 43 indisponibles · 0 téléchargements APK**
+**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 1 en test développeur · 2 en développement actuel · 2 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 0 usage personnel · 43 indisponibles · 0 téléchargements APK**
 
 > ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.
 >
-> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🔴 Indisponible.
+> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🟤 Usage personnel · 🔴 Indisponible.
 >
 > Les nouveaux jeux sont 🔴 non disponibles tant que le créateur n’a pas autorisé leur publication ; les choix manuels restent prioritaires. Les anciens projets supprimés restent visibles en rouge, en sommeil, jusqu’à une décision du créateur.
 >
@@ -44,6 +44,10 @@ _Aucun projet en réflexion actuellement._
 ## 🟡 Tests développeur
 
 - **cantilune** — test en cours par le développeur ; téléchargement public temporairement bloqué.
+
+## 🟤 Applications personnelles
+
+_Aucune application déclarée personnelle actuellement._
 
 ## 🔥 Développement actuel
 
@@ -77,6 +81,7 @@ Pour modifier cette liste, édite simplement le fichier **CORRECTIONS_BUGS.txt**
 - 🩷 **Rose — Disponible uniquement sur GitHub** : APK publique sur GitHub Releases ; aucune publication Google Play indiquée.
 - 🟢 **Vert — Google Play / test** : réservé à la version de test Google Play lorsque sa fiche Store est renseignée.
 - ⚪ **Gris — Stable pour le moment** : une APK existe mais aucune activité récente n’est détectée.
+- 🟤 **Marron — Usage personnel** : application réservée au créateur. Les APK restent en brouillon privé et aucune sortie publique n’est prévue. Ce statut doit être choisi manuellement.
 - 🔴 **Rouge — Pas disponible** : aucune APK publique n’est disponible dans Download.
 
 Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été choisie.
