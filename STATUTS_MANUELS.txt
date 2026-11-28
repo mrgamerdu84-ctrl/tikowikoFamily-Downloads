@@ -6,19 +6,15 @@
 
 TikowikoMusic|red
 TikowikoMusicV2|red
-tikowikocosystme|red
 tikowikocity|red
 pousseville|red
-tikowikodelivery|red
 tiko-express|red
-super-winner-de-la-fortune|red
 histoire-pour-enfants|red
 planete-sharky-game|red
 la-petite-boulangerie|red
 tikowikocitybulder|red
 SmoothinCreams|red
 tapas-fiesta|red
-snack-attack-|red
 l-attaque-des-dieux|red
 jackpot-sucr-casino|red
 Grimoix-petit-dragon|red
@@ -26,4 +22,8 @@ la-jungle-de-l-arcade|green
 cantilune|yellow
 ProxYvpn|red
 retro-city-gang|red
-TikowikoMusicV3|pink
+TikowikoMusicV3|red
+super-winner-de-la-fortune|red
+snack-attack-|red
+tikowikocosystme|red
+tikowikodelivery|red
