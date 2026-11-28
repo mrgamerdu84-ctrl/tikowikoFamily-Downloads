@@ -19,7 +19,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 0 en test développeur · 3 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 7 usage personnel · 36 indisponibles · 0 téléchargements APK**
+**47 projets référencés · 0 passés par Lovable à vérifier · 3 en réflexion · 0 en test développeur · 0 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 7 usage personnel · 36 indisponibles · 0 téléchargements APK**
 
 > ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.
 >
@@ -39,7 +39,9 @@ _Aucun projet passé par Lovable à vérifier actuellement._
 
 ## 🟣 Projets en réflexion
 
-_Aucun projet en réflexion actuellement._
+- **Retro City Gang** — projet en suspens, décision en cours sur la suite du développement.
+- **BETA retro-city-gang** — projet en suspens, décision en cours sur la suite du développement.
+- **La Ferme aux Poules** — projet en suspens, décision en cours sur la suite du développement.
 
 ## 🟡 Tests développeur
 
@@ -57,9 +59,7 @@ _Aucune application en test développeur actuellement._
 
 ## 🔥 Développement actuel
 
-- 🔵 Développement actif **Retro City Gang** — Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. · Sortie : À déterminer · mise à jour 28/11/2026
-- 🔵 Développement actif **BETA retro-city-gang** — Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. · Sortie : À déterminer · mise à jour 28/11/2026
-- 🔵 Développement actif **La Ferme aux Poules** — Jeu de simulation de ferme et d’élevage de poules. · Sortie : À déterminer · mise à jour —
+_Aucun développement récent détecté._
 
 Les applications les plus récemment mises à jour apparaissent en premier dans le catalogue.
 
@@ -98,9 +98,9 @@ Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été c
 
 | Application | Statut | Description | Sortie prévisionnelle | Pourquoi cette couleur ? | Mise à jour | Taille | Téléchargements | Télécharger | Détails |
 |---|---|---|---|---|---:|---:|---:|---|---|
-| 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | 🔵 Développement actif | Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. | À déterminer | Développement maintenu actif manuellement par le créateur. Dernière mise à jour il y a 30 jour(s). | 28/11/2026 | 3.7 Mo | 0 | [⬇️ Télécharger l'APK](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/download/untagged-8f2417a95f7669da37dc/retro-city-gang-v356-20261029-0901.apk?download=1) | [Voir la Release](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/retro-city-gang-latest) |
-| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🔵 Développement actif | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Développement maintenu actif manuellement par le créateur. Dernière mise à jour il y a 22 jour(s). | 28/11/2026 | 54.6 Mo | 0 | [⬇️ Télécharger l'APK](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/download/untagged-e035bbc5afd979575881/beta-retro-city-gang-v459-20261106-1425.apk?download=1) | [Voir la Release](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/beta-retro-city-gang-latest) |
-| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🔵 Développement actif | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Développement maintenu actif manuellement par le créateur. | — | — | 0 | ⏳ APK pas encore publié | — |
+| 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | 🟣 En réflexion | Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | 28/11/2026 | — | 0 | 🟣 Indisponible · projet en réflexion | 🤔 Projet en suspens |
+| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🟣 En réflexion | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | 28/11/2026 | — | 0 | 🟣 Indisponible · projet en réflexion | 🤔 Projet en suspens |
+| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🟣 En réflexion | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | — | — | 0 | 🟣 Indisponible · projet en réflexion | 🤔 Projet en suspens |
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible / test | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 18 jour(s). | 10/11/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | [Voir la Release GitHub](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/la-jungle-de-l-arcade-latest) |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
