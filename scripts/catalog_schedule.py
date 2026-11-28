@@ -2,7 +2,7 @@
 import argparse
 import json
 import os
-from catalog_metadata import FILE, load_metadata, release_start, today_paris, update, validate_date
+from catalog_metadata import FILE, load_metadata, release_start, today_paris, update, normalize_release_date
 from catalog_registry import load_registry, resolve, valid_id
 from catalog_status import change_status
 
@@ -20,7 +20,7 @@ def plan(app, value, kind, description=""):
         raise ValueError("Indique un identifiant d'application valide.")
     if kind not in {"estimee", "prevue"}:
         raise ValueError("Précise si la date est estimée ou prévue.")
-    validate_date(value)
+    value = normalize_release_date(value)
     update(key, description, value, kind)
     change_status([key], PLANNED)
 

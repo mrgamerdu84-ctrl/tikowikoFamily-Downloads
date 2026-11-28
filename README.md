@@ -63,10 +63,7 @@ _Aucune application en test développeur actuellement._
 ### 2027
 
 - ⚫ Sortie à venir **Retro City Gang** — Prévue en 2027 — date à préciser · 🔒 Non téléchargeable
-
-### Année à déterminer
-
-- ⚫ Sortie à venir **BETA retro-city-gang** — À déterminer · 🔒 Non téléchargeable
+- ⚫ Sortie à venir **BETA retro-city-gang** — Prévue : 26/06/2027 · 🔒 Non téléchargeable
 
 ## 🔥 Développement actuel
 
@@ -113,7 +110,7 @@ Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été c
 | 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🟣 En réflexion | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | — | — | 0 | 🟣 Indisponible · projet en réflexion | 🤔 Projet en suspens |
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible / test | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 18 jour(s). | 10/11/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | [Voir la Release GitHub](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/la-jungle-de-l-arcade-latest) |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | jeux de gang | Prévue en 2027 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
-| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
+| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | Démo rétro City gang | Prévue : 26/06/2027 | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Divertissement Zen +**<br><code>divertissement-zen-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |

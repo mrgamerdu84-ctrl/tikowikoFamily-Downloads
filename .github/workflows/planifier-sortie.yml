@@ -58,7 +58,7 @@ on:
           - "tikoWikoTaxi"
           - "Îlopolis"
       date_sortie:
-        description: "AAAA (ex. 2027), AAAA-MM ou AAAA-MM-JJ. Année seule = date à préciser."
+        description: "2027, juin 2027, 26 juin 2027, 2027 juin 26 ou 26/06/2027. Année seule = date à préciser."
         required: true
         type: string
       type_date:

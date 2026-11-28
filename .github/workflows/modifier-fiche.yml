@@ -63,7 +63,7 @@ on:
         required: false
         type: string
       date_sortie:
-        description: "Date : AAAA-MM-JJ, AAAA-MM ou AAAA. Nouvelle date = verrou public. Vide = conserver, - = indéterminée"
+        description: "Date : 2027, juin 2027, 26 juin 2027 ou 26/06/2027. Nouvelle date = verrou. Vide = conserver, - = indéterminée"
         required: false
         type: string
       type_date:

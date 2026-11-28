@@ -3,6 +3,7 @@ import argparse
 import html
 import json
 import re
+import unicodedata
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -35,6 +36,64 @@ def validate_date(value):
         date.fromisoformat(value + "-01-01")
     else:
         raise ValueError("Date attendue : AAAA-MM-JJ, AAAA-MM ou AAAA.")
+
+
+MONTHS = {
+    "janvier": 1, "janv": 1, "jan": 1,
+    "fevrier": 2, "fevr": 2, "fev": 2,
+    "mars": 3, "avril": 4, "avr": 4, "mai": 5,
+    "juin": 6, "juillet": 7, "juil": 7,
+    "aout": 8, "septembre": 9, "sept": 9, "sep": 9,
+    "octobre": 10, "oct": 10, "novembre": 11, "nov": 11,
+    "decembre": 12, "dec": 12,
+}
+
+
+def normalize_release_date(value):
+    """Accepte les dates françaises et ISO, sans inventer un mois ou un jour."""
+    if not isinstance(value, str):
+        raise ValueError("Indique une date, par exemple 2027, juin 2027 ou 26 juin 2027.")
+    text = " ".join(value.strip().casefold().split())
+    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+    text = text.replace(".", "").replace("1er", "1")
+    parts = re.split(r"[\s/-]+", text)
+    year = None
+    month = None
+    day = None
+
+    def is_year(part):
+        return bool(re.fullmatch(r"[0-9]{4}", part))
+
+    def number(part):
+        if not re.fullmatch(r"[0-9]{1,2}", part):
+            raise ValueError("Nombre de jour ou de mois invalide.")
+        return int(part)
+
+    def month_number(part):
+        return MONTHS[part] if part in MONTHS else number(part)
+
+    try:
+        if len(parts) == 1 and is_year(parts[0]):
+            year = parts[0]
+        elif len(parts) == 2 and is_year(parts[0]):
+            year, month = parts[0], month_number(parts[1])
+        elif len(parts) == 2 and is_year(parts[1]):
+            month, year = month_number(parts[0]), parts[1]
+        elif len(parts) == 3 and is_year(parts[0]):
+            year, month, day = parts[0], month_number(parts[1]), number(parts[2])
+        elif len(parts) == 3 and is_year(parts[2]):
+            day, month, year = number(parts[0]), month_number(parts[1]), parts[2]
+        else:
+            raise ValueError("Format de date inconnu.")
+        result = year
+        if month is not None:
+            result += f"-{month:02d}"
+        if day is not None:
+            result += f"-{day:02d}"
+        validate_date(result)
+        return result
+    except (ValueError, TypeError, KeyError):
+        raise ValueError("Date invalide. Exemples : 2027, juin 2027, 26 juin 2027, 2027 juin 26 ou 26/06/2027.") from None
 
 
 def today_paris():
@@ -107,7 +166,7 @@ def update(app, description, release_date, kind):
             entry["publication_verrouillee"] = True
         entry.update(sortie=None, type_date="indeterminee")
     elif release_date:
-        validate_date(release_date)
+        release_date = normalize_release_date(release_date)
         entry["sortie"] = release_date
         entry["publication_verrouillee"] = True
         entry["type_date"] = kind if kind != "conserver" else (

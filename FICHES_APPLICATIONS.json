@@ -5,9 +5,10 @@
     "type_date": "indeterminee"
   },
   "beta-retro-city-gang": {
-    "description": "Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration.",
-    "sortie": null,
-    "type_date": "indeterminee"
+    "description": "Démo rétro City gang",
+    "publication_verrouillee": true,
+    "sortie": "2027-06-26",
+    "type_date": "prevue"
   },
   "block-riot": {
     "description": "Projet de jeu Block Riot ; détails de gameplay à confirmer.",
