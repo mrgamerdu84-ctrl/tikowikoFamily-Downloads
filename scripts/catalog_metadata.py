@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 
 FILE = Path("FICHES_APPLICATIONS.json")
-from catalog_registry import canonical_key as key
+from catalog_registry import canonical_key as key, load_registry, resolve, valid_id
 
 
 def load_metadata():
@@ -89,9 +89,9 @@ def fields(metadata, repo_name):
 
 
 def update(app, description, release_date, kind):
-    if not re.fullmatch(r"[A-Za-z0-9._-]+", app.strip()):
-        raise ValueError("Indique le nom exact de l’application (sans espaces).")
-    app = key(app)
+    app = resolve(app, load_registry())
+    if not valid_id(app):
+        raise ValueError("Sélectionne une application dans la liste.")
     records = load_metadata()
     previous = records.get(app, {})
     entry = dict(previous)

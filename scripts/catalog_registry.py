@@ -1,5 +1,6 @@
 """Inventaire durable : les identifiants ne sont jamais retirés automatiquement."""
 import argparse
+from collections import Counter
 import json
 import re
 from pathlib import Path
@@ -48,12 +49,45 @@ def add_record(records, name, label=None):
         records.setdefault(key, label or display_for(key))
     return key
 
+NO_SELECTION = "— Sélectionner une application —"
+NO_APPLICATION = "— Aucune —"
+MENU_WORKFLOWS = (
+    "planifier-sortie.yml",
+    "autoriser-sortie.yml",
+    "modifier-fiche.yml",
+)
+
+
+def menu_labels(records):
+    """Nom lisible dans Actions, identifiant stable si deux noms se ressemblent."""
+    labels = {
+        key: " ".join(label.split()) if label.strip() and label.casefold() != key else display_for(key)
+        for key, label in records.items()
+    }
+    counts = Counter(label.casefold() for label in labels.values())
+    used = {NO_SELECTION.casefold(), NO_APPLICATION.casefold()}
+    result = {}
+    for key, label in sorted(labels.items(), key=lambda item: (item[1].casefold(), item[0])):
+        if (counts[label.casefold()] > 1 or label.casefold() in used
+                or (canonical_key(label) in records and canonical_key(label) != key)):
+            label = f"{label} [{key}]"
+        while label.casefold() in used:
+            label += f" [{key}]"
+        used.add(label.casefold())
+        result[label] = key
+    return result
+
+
 def resolve(value, records):
     value = value.strip()
-    for key, label in records.items():
+    key = canonical_key(value)
+    if key in records:
+        return key
+    for label, identifier in menu_labels(records).items():
         if label.casefold() == value.casefold():
-            return key
-    return canonical_key(value)
+            return identifier
+    matches = [key for key, label in records.items() if label.casefold() == value.casefold()]
+    return matches[0] if len(matches) == 1 else key
 
 def archived_keys(records):
     if not ARCHIVES.exists():
@@ -81,16 +115,43 @@ def archive(app):
             handle.write("\n" + key + "\n")
 
 def refresh_menu():
-    menu = Path(".github/workflows/choisir-statut.yml")
-    content = menu.read_text(encoding="utf-8")
-    options = '          - "— Aucune —"\n' + "".join(
-        f"          - {json.dumps(key, ensure_ascii=False)}\n" for key in sorted(load_registry())
-    )
+    labels = list(menu_labels(load_registry()))
+    if not labels:
+        raise ValueError("L'inventaire est vide ; menus inchangés.")
+
+    def choice_options(first):
+        return "".join(f"          - {json.dumps(label, ensure_ascii=False)}\n"
+                       for label in [first, *labels])
+
+    directory = Path(".github/workflows")
+    updates = {}
+    grouped = directory / "choisir-statut.yml"
+    content = grouped.read_text(encoding="utf-8")
     pattern = r'(?m)(^      application_[1-8]:\n(?:^        [^\n]+\n)*?^        options:\n)(?:^          - [^\n]+\n)+'
-    updated, n = re.subn(pattern, lambda match: match.group(1) + options, content)
+    updated, n = re.subn(pattern, lambda match: match.group(1) + choice_options(NO_APPLICATION), content)
     if n != 8:
         raise ValueError(f"Menu inattendu : {n} listes au lieu de 8.")
-    menu.write_text(updated, encoding="utf-8")
+    updates[grouped] = updated
+    for name in MENU_WORKFLOWS:
+        path = directory / name
+        content = path.read_text(encoding="utf-8")
+        pattern = r'(?m)^      application:\n(?:^        [^\n]+\n|^          - [^\n]+\n)+'
+        block = (
+            '      application:\n'
+            '        description: "Sélectionne le jeu ou l’application par son nom"\n'
+            '        required: true\n'
+            '        type: choice\n'
+            f'        default: {json.dumps(NO_SELECTION, ensure_ascii=False)}\n'
+            '        options:\n'
+            + choice_options(NO_SELECTION)
+        )
+        updated, n = re.subn(pattern, lambda _: block, content)
+        if n != 1:
+            raise ValueError(f"Menu application introuvable : {name}")
+        updates[path] = updated
+    # Ne rien écrire jusqu'à validation des quatre structures.
+    for path, updated in updates.items():
+        path.write_text(updated, encoding="utf-8")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
