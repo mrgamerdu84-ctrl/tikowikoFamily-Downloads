@@ -19,7 +19,6 @@ l-attaque-des-dieux|red
 jackpot-sucr-casino|red
 Grimoix-petit-dragon|red
 la-jungle-de-l-arcade|green
-cantilune|yellow
 retro-city-gang|red
 TikowikoMusicV3|red
 super-winner-de-la-fortune|red
@@ -32,3 +31,11 @@ divertissement-zen-|brown
 proxyvpn|brown
 tikowiko-anti-virus-|brown
 tikowiko-security|brown
+beta-retro-city-gang|red
+block-riot|red
+bloqs|red
+cantilune|red
+chicken-coop-charm|red
+clandestin-arcade-manager|red
+game-booster4k|red
+gang-de-serpent|red

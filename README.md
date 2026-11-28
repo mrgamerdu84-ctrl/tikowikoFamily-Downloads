@@ -19,7 +19,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 1 en test développeur · 2 en développement actuel · 2 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 6 usage personnel · 37 indisponibles · 0 téléchargements APK**
+**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 0 en test développeur · 1 en développement actuel · 1 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 6 usage personnel · 39 indisponibles · 0 téléchargements APK**
 
 > ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.
 >
@@ -43,7 +43,7 @@ _Aucun projet en réflexion actuellement._
 
 ## 🟡 Tests développeur
 
-- **cantilune** — test en cours par le développeur ; téléchargement public temporairement bloqué.
+_Aucune application en test développeur actuellement._
 
 ## 🟤 Applications personnelles
 
@@ -57,7 +57,6 @@ _Aucun projet en réflexion actuellement._
 ## 🔥 Développement actuel
 
 - 🟠 Correction active **Tikowikoconvertie** — Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. · Sortie : À déterminer · mise à jour 15/11/2026
-- 🟠 Correction active **BETA retro-city-gang** — Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. · Sortie : À déterminer · mise à jour 06/11/2026
 
 Les applications les plus récemment mises à jour apparaissent en premier dans le catalogue.
 
@@ -72,7 +71,6 @@ _Aucune APK GitHub uniquement signalée actuellement._
 ## 🛠️ Applications en correction de bugs
 
 - **Tikowikoconvertie**
-- **BETA retro-city-gang**
 
 Pour modifier cette liste, édite simplement le fichier **CORRECTIONS_BUGS.txt** : une application par ligne. Tu peux écrire soit le nom du dépôt, soit le nom affiché dans le catalogue.
 
@@ -97,9 +95,7 @@ Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été c
 
 | Application | Statut | Description | Sortie prévisionnelle | Pourquoi cette couleur ? | Mise à jour | Taille | Téléchargements | Télécharger | Détails |
 |---|---|---|---|---|---:|---:|---:|---|---|
-| 🎮 **cantilune**<br><code>cantilune</code> | 🟡 Test développeur | Projet de jeu dans l’univers de Cantilune ; détails de gameplay à confirmer. | À déterminer | Le développeur teste actuellement cette application avant une éventuelle mise à disposition publique. | 18/10/2026 | — | 0 | 🟡 Indisponible · test développeur en cours | 🧪 Test développeur |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟠 Correction active | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | À déterminer | Des corrections de bugs ou correctifs sont indiqués dans la dernière version. Dernière mise à jour il y a 12 jour(s). | 15/11/2026 | — | 0 | 🟠 Indisponible · correction de bugs en cours | 🛠️ Correction en cours |
-| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🟠 Correction active | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Des corrections de bugs ou correctifs sont indiqués dans la dernière version. Dernière mise à jour il y a 22 jour(s). | 06/11/2026 | — | 0 | 🟠 Indisponible · correction de bugs en cours | 🛠️ Correction en cours |
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible / test | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 18 jour(s). | 10/11/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | [Voir la Release GitHub](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/la-jungle-de-l-arcade-latest) |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Divertissement Zen +**<br><code>divertissement-zen-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
@@ -108,12 +104,14 @@ Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été c
 | 🎮 **Tikowiko Intelligent**<br><code>tikowikointelligent-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Security**<br><code>tikowiko-security</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔴 Pas disponible | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
+| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🔴 Pas disponible | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Application déclarée indisponible par le créateur. | 06/11/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | 🔴 Pas disponible | Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
-| 🎮 **block-riot**<br><code>block-riot</code> | 🔴 Pas disponible | Projet de jeu Block Riot ; détails de gameplay à confirmer. | À déterminer | Nouvelle APK en attente de validation du créateur. | 29/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
+| 🎮 **block-riot**<br><code>block-riot</code> | 🔴 Pas disponible | Projet de jeu Block Riot ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🔴 Pas disponible | Simulation d’entreprise de démolition en ville. | À déterminer | Nouvelle APK en attente de validation du créateur. | 27/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔴 Pas disponible | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **pole-nord-magique**<br><code>pole-nord-magique</code> | 🔴 Pas disponible | Projet ludique dans l’univers magique du pôle Nord. | À déterminer | Nouvelle APK en attente de validation du créateur. | 25/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
-| 🎮 **Bloqs Builder**<br><code>bloqs</code> | 🔴 Pas disponible | Jeu de construction et d’aventure avec création de bâtiments et progression. | À déterminer | Nouvelle APK en attente de validation du créateur. | 25/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
+| 🎮 **Bloqs Builder**<br><code>bloqs</code> | 🔴 Pas disponible | Jeu de construction et d’aventure avec création de bâtiments et progression. | À déterminer | Application déclarée indisponible par le créateur. | 25/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
+| 🎮 **cantilune**<br><code>cantilune</code> | 🔴 Pas disponible | Projet de jeu dans l’univers de Cantilune ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 18/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **Ecosylune**<br><code>tikowikocosystme</code> | 🔴 Pas disponible | Projet de jeu Ecosylune ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 15/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **Jackpot Sucré Casino**<br><code>jackpot-sucr-casino</code> | 🔴 Pas disponible | Jeu sur le thème du casino et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | 15/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔴 Pas disponible | Jeu autour de l’univers de la boulangerie. | À déterminer | Application déclarée indisponible par le créateur. | 13/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
