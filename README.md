@@ -19,7 +19,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 0 en test développeur · 0 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 9 usage personnel · 37 indisponibles · 0 téléchargements APK**
+**47 projets référencés · 0 passés par Lovable à vérifier · 0 en réflexion · 0 en test développeur · 3 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 7 usage personnel · 36 indisponibles · 0 téléchargements APK**
 
 > ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.
 >
@@ -48,10 +48,8 @@ _Aucune application en test développeur actuellement._
 ## 🟤 Applications personnelles
 
 - **Tikowikoconvertie** — réservé au créateur, aucune diffusion publique prévue.
-- **BETA retro-city-gang** — réservé au créateur, aucune diffusion publique prévue.
 - **ProxyVpn** — réservé au créateur, aucune diffusion publique prévue.
 - **Divertissement Zen +** — réservé au créateur, aucune diffusion publique prévue.
-- **La Ferme aux Poules** — réservé au créateur, aucune diffusion publique prévue.
 - **Tikowiko Agenda Budgétaire** — réservé au créateur, aucune diffusion publique prévue.
 - **TikoWiko Anti-virus** — réservé au créateur, aucune diffusion publique prévue.
 - **Tikowiko Intelligent** — réservé au créateur, aucune diffusion publique prévue.
@@ -59,7 +57,9 @@ _Aucune application en test développeur actuellement._
 
 ## 🔥 Développement actuel
 
-_Aucun développement récent détecté._
+- 🔵 Développement actif **Retro City Gang** — Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. · Sortie : À déterminer · mise à jour 28/11/2026
+- 🔵 Développement actif **BETA retro-city-gang** — Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. · Sortie : À déterminer · mise à jour 28/11/2026
+- 🔵 Développement actif **La Ferme aux Poules** — Jeu de simulation de ferme et d’élevage de poules. · Sortie : À déterminer · mise à jour —
 
 Les applications les plus récemment mises à jour apparaissent en premier dans le catalogue.
 
@@ -98,18 +98,18 @@ Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été c
 
 | Application | Statut | Description | Sortie prévisionnelle | Pourquoi cette couleur ? | Mise à jour | Taille | Téléchargements | Télécharger | Détails |
 |---|---|---|---|---|---:|---:|---:|---|---|
+| 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | 🔵 Développement actif | Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. | À déterminer | Développement maintenu actif manuellement par le créateur. Dernière mise à jour il y a 30 jour(s). | 28/11/2026 | 3.7 Mo | 0 | [⬇️ Télécharger l'APK](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/download/untagged-8f2417a95f7669da37dc/retro-city-gang-v356-20261029-0901.apk?download=1) | [Voir la Release](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/retro-city-gang-latest) |
+| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🔵 Développement actif | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | À déterminer | Développement maintenu actif manuellement par le créateur. Dernière mise à jour il y a 22 jour(s). | 28/11/2026 | 54.6 Mo | 0 | [⬇️ Télécharger l'APK](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/download/untagged-e035bbc5afd979575881/beta-retro-city-gang-v459-20261106-1425.apk?download=1) | [Voir la Release](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/beta-retro-city-gang-latest) |
+| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🔵 Développement actif | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Développement maintenu actif manuellement par le créateur. | — | — | 0 | ⏳ APK pas encore publié | — |
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible / test | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 18 jour(s). | 10/11/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | [Voir la Release GitHub](https://github.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/releases/tag/la-jungle-de-l-arcade-latest) |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
-| 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | 🟤 Usage personnel | Branche de test de Rétro City Gang, jeu urbain rétro avec missions et exploration. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 06/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Divertissement Zen +**<br><code>divertissement-zen-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
-| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🟤 Usage personnel | Jeu de simulation de ferme et d’élevage de poules. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Agenda Budgétaire**<br><code>tikowiko-agenda-budg-taire</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **TikoWiko Anti-virus**<br><code>tikowiko-anti-virus-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Intelligent**<br><code>tikowikointelligent-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Security**<br><code>tikowiko-security</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔴 Pas disponible | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
-| 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | 🔴 Pas disponible | Aventure urbaine rétro avec personnages, missions, véhicules et exploration de la ville. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **block-riot**<br><code>block-riot</code> | 🔴 Pas disponible | Projet de jeu Block Riot ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🔴 Pas disponible | Simulation d’entreprise de démolition en ville. | À déterminer | Nouvelle APK en attente de validation du créateur. | 27/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔴 Pas disponible | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔴 APK indisponible | ⛔ Indisponible |

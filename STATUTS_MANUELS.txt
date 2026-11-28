@@ -19,7 +19,6 @@ l-attaque-des-dieux|red
 jackpot-sucr-casino|red
 Grimoix-petit-dragon|red
 la-jungle-de-l-arcade|green
-retro-city-gang|red
 TikowikoMusicV3|red
 super-winner-de-la-fortune|red
 snack-attack-|red
@@ -39,5 +38,6 @@ clandestin-arcade-manager|red
 game-booster4k|red
 gang-de-serpent|red
 tikowikoconvertie|brown
-beta-retro-city-gang|brown
-la-ferme-aux-poules|brown
+beta-retro-city-gang|blue
+retro-city-gang|blue
+la-ferme-aux-poules|blue
