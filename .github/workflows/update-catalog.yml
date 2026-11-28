@@ -12,6 +12,10 @@ on:
       - "STATUTS_COULEURS.txt"
       - "STATUTS_MANUELS.txt"
       - "scripts/update_catalog.py"
+      - "scripts/catalog_registry.py"
+      - "scripts/catalog_metadata.py"
+      - "APPLICATIONS_DETECTEES.json"
+      - "FICHES_APPLICATIONS.json"
       - ".github/workflows/update-catalog.yml"
   schedule:
     - cron: "17 */6 * * *"
@@ -22,7 +26,7 @@ permissions:
 
 concurrency:
   group: catalogue-public
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   catalogue:
@@ -44,13 +48,13 @@ jobs:
       - name: Publier le catalogue
         run: |
           set -e
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md APPLICATIONS_DETECTEES.json; then
             echo "Catalogue déjà à jour."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md APPLICATIONS_DETECTEES.json
           git commit -m "Met à jour automatiquement le catalogue APK"
           git push origin HEAD:main

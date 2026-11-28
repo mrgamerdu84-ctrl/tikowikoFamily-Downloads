@@ -7,12 +7,7 @@ from datetime import date
 from pathlib import Path
 
 FILE = Path("FICHES_APPLICATIONS.json")
-ALIASES = {"la-petite-boulangerie-refonte": "la-petite-boulangerie"}
-
-
-def key(name):
-    name = name.strip().casefold()
-    return ALIASES.get(name, name)
+from catalog_registry import canonical_key as key
 
 
 def load_metadata():
@@ -68,13 +63,6 @@ def update(app, description, release_date, kind):
         raise ValueError("Indique le nom exact de l’application (sans espaces).")
     app = key(app)
     records = load_metadata()
-    # Ne jamais restaurer une application volontairement supprimée.
-    deleted = Path("APPLICATIONS_SUPPRIMEES.txt")
-    if deleted.exists() and app in {
-        key(line) for line in deleted.read_text(encoding="utf-8").splitlines()
-        if line.strip() and not line.lstrip().startswith("#")
-    }:
-        raise ValueError("Application supprimée du catalogue : restauration nécessaire au préalable.")
     previous = records.get(app, {})
     entry = dict(previous)
     description = description.strip()

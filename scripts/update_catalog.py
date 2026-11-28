@@ -4,7 +4,8 @@ import os
 import re
 import urllib.request
 from datetime import datetime, timezone
-from catalog_metadata import load_metadata, fields
+from catalog_metadata import load_metadata, fields, markdown_text
+from catalog_registry import canonical_key, load_registry, add_record, archived_keys, write_registry
 
 METADATA_ONLY = os.environ.get("CATALOG_METADATA_ONLY") == "1"
 APP_METADATA = load_metadata()
@@ -68,13 +69,6 @@ KNOWN_APPS = {
     "tikowikocitybulder": "Tikowiko City Builder",
 }
 
-# Ancienne variante de Release -> jeu unique. Aucun fichier APK n'est supprimé.
-APP_ALIASES = {"la-petite-boulangerie-refonte": "la-petite-boulangerie"}
-
-def canonical_key(name):
-    key = name.strip().casefold()
-    return APP_ALIASES.get(key, key)
-
 def safe_tag(name):
     return re.sub(r"[^a-z0-9._-]", "-", name.lower()) + "-latest"
 
@@ -108,25 +102,6 @@ def api_patch(url, payload):
     req = urllib.request.Request(url, data=data, headers=headers, method="PATCH")
     with urllib.request.urlopen(req) as response:
         return json.load(response)
-
-def api_delete(url):
-    if METADATA_ONLY:
-        return False
-    token = os.environ.get("GITHUB_TOKEN", "")
-    if not token:
-        return False
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "tikowikoFamily-catalog",
-        "Authorization": f"Bearer {token}",
-    }
-    req = urllib.request.Request(url, headers=headers, method="DELETE")
-    try:
-        with urllib.request.urlopen(req) as response:
-            return response.status in (200, 202, 204)
-    except Exception:
-        return False
 
 def forced_download_url(asset):
     """Force le navigateur mobile à traiter l'asset GitHub comme un téléchargement."""
@@ -164,20 +139,6 @@ def load_bugfix_apps():
 
 BUGFIX_APPS = load_bugfix_apps()
 
-def load_deleted_apps():
-    selected = set()
-    if not os.path.exists(DELETED_FILE):
-        return selected
-    with open(DELETED_FILE, "r", encoding="utf-8") as handle:
-        for raw_line in handle:
-            line = raw_line.strip()
-            if not line or line.startswith("#"):
-                continue
-            selected.add(line.casefold())
-    return selected
-
-DELETED_APPS = load_deleted_apps()
-
 def load_stable_apps():
     selected = set()
     if not os.path.exists(STABLE_FILE):
@@ -202,7 +163,7 @@ def load_manual_statuses():
             if not line or line.startswith("#") or "|" not in line:
                 continue
             app, color = line.split("|", 1)
-            app = app.strip().casefold()
+            app = canonical_key(app)
             color = color.strip().lower()
             if app and color in {"purple", "cyan", "yellow", "orange", "blue", "pink", "green", "gray", "red"}:
                 selected[app] = color
@@ -227,7 +188,7 @@ MANUAL_STATUS_ALIASES = {
 }
 
 def manual_status_for(repo_name, display_name):
-    keys = [repo_name.casefold(), display_name.casefold()]
+    keys = [canonical_key(repo_name), canonical_key(display_name)]
     alias = MANUAL_STATUS_ALIASES.get(repo_name.casefold())
     if alias:
         keys.append(alias.casefold())
@@ -240,12 +201,6 @@ def is_stable_selected(repo_name, display_name):
     return (
         repo_name.casefold() in STABLE_APPS
         or display_name.casefold() in STABLE_APPS
-    )
-
-def is_deleted_app(repo_name, display_name=""):
-    return (
-        repo_name.casefold() in DELETED_APPS
-        or (display_name and display_name.casefold() in DELETED_APPS)
     )
 
 def is_bugfix_selected(repo_name, display_name):
@@ -349,32 +304,14 @@ def sync_app_release_visibility(repo_name, should_hide):
             changed += 1
     return changed
 
-releases = api_get(
-    f"https://api.github.com/repos/{OWNER}/{REPO}/releases?per_page=100"
-)
-
-release_by_tag = {
-    release.get("tag_name"): release
-    for release in releases
-}
-
-# Départs connus, en ignorant définitivement les applications supprimées.
-apps = {
-    repo_name: display_name
-    for repo_name, display_name in KNOWN_APPS.items()
-    if not is_deleted_app(repo_name, display_name)
-}
-
-# Variantes, alias et différences de casse ne doivent jamais créer deux fiches.
-app_keys_folded = {canonical_key(repo_name): repo_name for repo_name in apps}
-
-# Un nouveau nom choisi dans GitHub Actions apparaît sans APK.
-for repo_name in MANUAL_STATUSES:
-    key = canonical_key(repo_name)
-    if key in app_keys_folded or is_deleted_app(repo_name):
-        continue
-    apps[repo_name] = repo_name.replace("-", " ").replace("_", " ").title()
-    app_keys_folded[key] = repo_name
+releases = []
+for page in range(1, 1001):
+    batch = api_get(f"https://api.github.com/repos/{OWNER}/{REPO}/releases?per_page=100&page={page}")
+    releases.extend(batch)
+    if len(batch) < 100:
+        break
+else:
+    raise RuntimeError("Pagination des Releases incomplète.")
 
 def release_repo_guess(release):
     tag = release.get("tag_name") or ""
@@ -383,50 +320,25 @@ def release_repo_guess(release):
     match = re.fullmatch(r"(.+)-v\d+", tag)
     return match.group(1) if match else ""
 
-# Supprimer du dépôt Download les anciennes Releases des applications placées
-# dans APPLICATIONS_SUPPRIMEES.txt pour qu'elles ne puissent plus réapparaître.
-for release in list(releases):
-    repo_guess = release_repo_guess(release)
-    if not repo_guess:
-        continue
-    known_key = next((k for k in KNOWN_APPS if k.casefold() == repo_guess.casefold()), repo_guess)
-    known_display = KNOWN_APPS.get(known_key, "")
-    title = (release.get("name") or "").replace(" — Android", "").strip()
-    title = re.sub(r"\s+v\d+\s*\(dernière\)$", "", title, flags=re.IGNORECASE)
-    if is_deleted_app(repo_guess, known_display or title):
-        api_delete(f"https://api.github.com/repos/{OWNER}/{REPO}/releases/{release['id']}")
-
-# Une Release "-latest", publique ou brouillon, peut ajouter un nouveau jeu.
-# Les variantes et les différences de casse restent fusionnées.
-for release in releases:
-    tag = release.get("tag_name") or ""
-    if not tag.endswith("-latest"):
-        continue
-    apks = [a for a in release.get("assets", []) if a.get("name", "").lower().endswith(".apk")]
-    if not apks:
-        continue
-    repo_name = tag[:-7]
-    title = (release.get("name") or "").replace(" — Android", "").strip()
-    title = re.sub(r"\s+v\d+\s*\(dernière\)$", "", title, flags=re.IGNORECASE)
-    display_guess = title or repo_name.replace("-", " ").replace("_", " ").title()
-
-    if is_deleted_app(repo_name, display_guess):
-        continue
-
-    folded = canonical_key(repo_name)
-    if folded in app_keys_folded:
-        continue
-
-    apps[repo_name] = display_guess
-    app_keys_folded[folded] = repo_name
-
-# Une fiche renseignée explicitement peut aussi référencer un projet sans APK.
+# L'inventaire durable réunit projets anciens, nouveaux, fiches, statuts et Releases.
+apps = load_registry()
+for repo_name, display_name in KNOWN_APPS.items():
+    add_record(apps, repo_name, display_name)
+for repo_name in MANUAL_STATUSES:
+    add_record(apps, repo_name)
 for repo_name in APP_METADATA:
-    folded = canonical_key(repo_name)
-    display_guess = repo_name.replace("-", " ").replace("_", " ").title()
-    if folded not in app_keys_folded and not is_deleted_app(repo_name, display_guess):
-        apps[repo_name] = display_guess
-        app_keys_folded[folded] = repo_name
+    add_record(apps, repo_name)
+for release in releases:
+    repo_name = release_repo_guess(release)
+    if not repo_name or not any(a.get("name", "").lower().endswith(".apk") for a in release.get("assets", [])):
+        continue
+    title = (release.get("name") or "").replace(" — Android", "").strip()
+    title = re.sub(r"\s+v\d+\s*(?:\(dernière\))?$", "", title, flags=re.IGNORECASE).strip()
+    add_record(apps, repo_name, title or None)
+for repo_name in archived_keys(apps):
+    add_record(apps, repo_name)
+archived = archived_keys(apps)
+write_registry(apps)
 
 # Conserver toutes les versions historiques, afficher seulement la -latest
 # la plus récente de chaque jeu canonique.
@@ -453,6 +365,8 @@ for repo_name, display_name in apps.items():
     color_icon, progress_label, reason, color_key = automatic_status(
         repo_name, display_name, release, apk, bugfix, stable, store_info, manual
     )
+    if canonical_key(repo_name) in archived:
+        color_icon, progress_label, reason, color_key = ("🔴", "Pas disponible · en sommeil", "Ancien projet en sommeil. Seul le créateur peut décider de le réactiver.", "red")
 
     # Orange, violet et rouge : aucune APK publique pendant ce statut.
     sync_app_release_visibility(repo_name, color_key in ("orange", "purple", "cyan", "yellow", "red"))
@@ -462,7 +376,8 @@ for repo_name, display_name in apps.items():
     base = {
         "description": description,
         "planned_release": planned_release,
-        "name": display_name,
+        "name": markdown_text(display_name),
+        "app_id": repo_name,
         "status": f"{color_icon} {progress_label}",
         "reason": reason,
         "bugfix": color_key == "orange",
@@ -610,7 +525,7 @@ catalog = [
     '>',
     '> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🔴 Indisponible.',
     '>',
-    '> Les nouveaux jeux sont 🔴 non disponibles tant que le créateur n’a pas autorisé leur publication ; les choix manuels restent prioritaires.',
+    '> Les nouveaux jeux sont 🔴 non disponibles tant que le créateur n’a pas autorisé leur publication ; les choix manuels restent prioritaires. Les anciens projets supprimés restent visibles en rouge, en sommeil, jusqu’à une décision du créateur.',
     '>',
     '> 🧪 Les APK disponibles sont des **versions de test en développement** : elles sont installables et testables, mais ne sont pas encore considérées comme des versions finales.',
     '>',
@@ -673,7 +588,7 @@ catalog = [
 ]
 for item in rows:
     catalog.append(
-        f"| 🎮 **{item['name']}** | {item['status']} | {item['description']} | {item['planned_release']} | {item['reason']} | {item['date']} | {item['size']} | "
+        f"| 🎮 **{item['name']}**<br><code>{item['app_id']}</code> | {item['status']} | {item['description']} | {item['planned_release']} | {item['reason']} | {item['date']} | {item['size']} | "
         f"{item['downloads']} | {item['download']} | {item['details']} |"
     )
 
@@ -700,7 +615,9 @@ catalog += [
     '## 🔄 Mises à jour automatiques',
     '',
     'Quand le Builder publie un nouvel APK, sa Release publique met automatiquement ce catalogue à jour.',
-    'Un futur projet non encore référencé sera ajouté à sa première Release APK (même privée), dès sa sélection dans les statuts manuels ou à la création d’une fiche.',
+    'Le Builder détecte régulièrement les projets anciens et nouveaux, même sans APK. Aucun projet détecté ne disparaît automatiquement du catalogue. Les identifiants sous les noms servent aussi au champ applications_libres.',
+    '',
+    'Pour réactiver un projet en sommeil, choisir volontairement une couleur différente du rouge dans **Actions → Changer le statut de plusieurs applications**. Le statut automatique ne réactive pas une archive et aucune APK supprimée n’est recréée.',
     '',
     'Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.',
     '',

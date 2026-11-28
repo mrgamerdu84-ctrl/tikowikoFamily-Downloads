@@ -57,13 +57,13 @@ jobs:
       - name: Enregistrer la fiche et le catalogue
         run: |
           set -e
-          if git diff --quiet FICHES_APPLICATIONS.json README.md; then
+          if git diff --quiet FICHES_APPLICATIONS.json APPLICATIONS_DETECTEES.json README.md; then
             echo "Aucun changement."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add FICHES_APPLICATIONS.json README.md
+          git add FICHES_APPLICATIONS.json APPLICATIONS_DETECTEES.json README.md
           git commit -m "Met à jour une fiche du catalogue [skip ci]"
           git push origin HEAD:main
           echo "Fiche mise à jour. Les couleurs et les Releases n'ont pas été modifiées." >> "$GITHUB_STEP_SUMMARY"
