@@ -18,7 +18,6 @@ tapas-fiesta|red
 l-attaque-des-dieux|red
 jackpot-sucr-casino|red
 Grimoix-petit-dragon|red
-la-jungle-de-l-arcade|green
 TikowikoMusicV3|red
 super-winner-de-la-fortune|red
 snack-attack-|red
@@ -41,3 +40,4 @@ tikowikoconvertie|brown
 la-ferme-aux-poules|purple
 retro-city-gang|black
 beta-retro-city-gang|black
+la-jungle-de-l-arcade|green
