@@ -1,5 +1,9 @@
 # À propos de tikowikoFamily
 
+<p align="center">
+  <img src="branding/icone-presentation.jpg" width="150" alt="Icône de présentation tikowikoFamily">
+</p>
+
 [← Retour au catalogue des jeux et applications](README.md)
 
 ## Un projet indépendant, porté par la passion

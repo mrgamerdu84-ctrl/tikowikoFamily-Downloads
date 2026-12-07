@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/main/branding/1000034393.png" width="1100" alt="Bannière officielle Tikowiko Family Downloads — jeux et applications Android">
+<img src="branding/banniere-catalogue.jpg" width="1100" alt="Bannière officielle Tikowiko Family Downloads — jeux et applications Android">
 
 # 🎮 tikowikoFamily
 
@@ -169,7 +169,7 @@ _Aucun projet dans cette catégorie._
 
 ## 👨‍💻 Développeur
 
-<img src="https://github.com/mrgamerdu84-ctrl.png" width="90" alt="Développeur tikowikoFamily">
+<img src="branding/icone-presentation.jpg" width="90" alt="Icône de présentation tikowikoFamily">
 
 **tikowikoFamily**  
 Contact : **mrgamerdu84@gmail.com**
