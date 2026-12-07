@@ -5,10 +5,10 @@
     "type_date": "indeterminee"
   },
   "beta-retro-city-gang": {
-    "description": "en retard sur le jeu retardé d'un an",
+    "description": "retard sur le jeu repousser sortie 2028",
     "publication_verrouillee": true,
     "sortie": "2028",
-    "type_date": "prevue"
+    "type_date": "estimee"
   },
   "block-riot": {
     "description": "Projet de jeu Block Riot ; détails de gameplay à confirmer.",

@@ -39,5 +39,5 @@ gang-de-serpent|red
 tikowikoconvertie|brown
 la-ferme-aux-poules|purple
 la-jungle-de-l-arcade|green
-beta-retro-city-gang|black
 retro-city-gang|black
+beta-retro-city-gang|black
