@@ -42,6 +42,10 @@
 #             -> APK privée ; le calendrier est indépendant des couleurs.
 #             -> aucun téléchargement avant la période annoncée et l’autorisation du créateur.
 #
+# 🟧 Abandonné = Développement arrêté
+#             -> visible au catalogue, hors calendrier public, APK privées.
+#             -> reprise uniquement sur choix volontaire du créateur.
+#
 # 🔴 Rouge  = Indisponible
 #             -> l'APK ne doit pas être proposée au public.
 #
@@ -50,5 +54,5 @@
 #
 # Le créateur doit sélectionner bleu/rose/vert/gris pour autoriser une APK publique.
 #
-# Les statuts 💙 🟣 🟡 🟠 🟤 ⚫ 🔴 bloquent le téléchargement public.
+# Les statuts 💙 🟣 🟡 🟠 🟤 ⚫ 🟧 🔴 bloquent le téléchargement public.
 # Les statuts 🔵 🩷 🟢 ⚪ permettent une APK publique si une Release existe.

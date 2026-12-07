@@ -4,7 +4,7 @@ import json
 import os
 from catalog_metadata import FILE, load_metadata, release_start, today_paris, update, normalize_release_date
 from catalog_registry import load_registry, resolve, valid_id
-from catalog_status import change_status
+from catalog_status import change_status, is_abandoned
 
 PLANNED = "⚫ Noir — Sortie à venir"
 PUBLIC = {
@@ -28,6 +28,8 @@ def authorize(app, status, today=None):
     key = resolve(app, load_registry())
     if not valid_id(key) or status not in PUBLIC:
         raise ValueError("Application ou statut de diffusion invalide.")
+    if is_abandoned(key):
+        raise ValueError("Ce projet est abandonné. Reprends son développement explicitement avant toute autorisation de sortie.")
     records = load_metadata()
     entry = records.get(key)
     if not entry or not entry.get("sortie"):

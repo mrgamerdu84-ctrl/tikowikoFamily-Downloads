@@ -19,11 +19,11 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 0 passés par Lovable à vérifier · 1 en réflexion · 0 en test développeur · 0 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 2 sorties à venir · 7 usage personnel · 36 indisponibles · 0 téléchargements APK**
+**47 projets référencés · 0 passés par Lovable à vérifier · 1 en réflexion · 0 en test développeur · 0 en développement actuel · 0 en correction · 1 sur Google Play Test · 0 disponibles uniquement sur GitHub · 2 sorties à venir · 7 usage personnel · 0 abandonnés · 36 indisponibles · 0 téléchargements APK**
 
 > ⚠️ Certaines APK sont encore en développement et peuvent donc contenir quelques bugs.
 >
-> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🟤 Usage personnel · ⚫ Sortie à venir · 🔴 Indisponible.
+> **Couleurs :** 💙 Passé par Lovable / à vérifier · 🟣 En réflexion · 🟡 Test développeur · 🟠 Correction active · 🔵 Développement actif · 🩷 GitHub uniquement · 🟢 Google Play / test · ⚪ Stable · 🟤 Usage personnel · ⚫ Sortie à venir · 🟧 Abandonné · 🔴 Indisponible.
 >
 > Les nouveaux jeux sont 🔴 non disponibles tant que le créateur n’a pas autorisé leur publication ; les choix manuels restent prioritaires. Les anciens projets supprimés restent visibles en rouge, en sommeil, jusqu’à une décision du créateur.
 >
@@ -54,6 +54,10 @@ _Aucune application en test développeur actuellement._
 - **TikoWiko Anti-virus** — réservé au créateur, aucune diffusion publique prévue.
 - **Tikowiko Intelligent** — réservé au créateur, aucune diffusion publique prévue.
 - **Tikowiko Security** — réservé au créateur, aucune diffusion publique prévue.
+
+## 🟧 Projets abandonnés
+
+_Aucun projet déclaré abandonné actuellement._
 
 ## 📅 Calendrier des sorties prévues ou estimées
 
@@ -97,6 +101,7 @@ Pour modifier cette liste, édite simplement le fichier **CORRECTIONS_BUGS.txt**
 - ⚪ **Gris — Stable pour le moment** : une APK existe mais aucune activité récente n’est détectée.
 - 🟤 **Marron — Usage personnel** : application réservée au créateur. Les APK restent en brouillon privé et aucune sortie publique n’est prévue. Ce statut doit être choisi manuellement.
 - ⚫ **Noir — Sortie à venir** : projet annoncé avec date estimée ou prévue, non téléchargeable. Le verrou de sortie persiste même si le projet change de couleur ; publication uniquement sur autorisation après la période annoncée.
+- 🟧 **Abandonné — Développement arrêté** : projet conservé au catalogue, retiré du calendrier des sorties et non téléchargeable. Les dates restent enregistrées ; seule une décision volontaire du créateur peut relancer le projet.
 - 🔴 **Rouge — Pas disponible** : aucune APK publique n’est disponible dans Download.
 
 Chaque ligne du catalogue explique automatiquement pourquoi la couleur a été choisie.

@@ -456,6 +456,7 @@ on:
           - "⚪ Gris — Stable pour le moment"
           - "🟤 Marron — Usage personnel (réservé au créateur)"
           - "⚫ Noir — Sortie à venir"
+          - "🟧 Abandonné — Développement arrêté"
           - "🔴 Rouge — Indisponible"
           - "⚙️ Automatique — Choix automatique"
 
