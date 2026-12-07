@@ -579,6 +579,8 @@ catalog = [
     '',
     '### Jeux & applications Android',
     '',
+    '[À propos du créateur et des contributions techniques](A-PROPOS.md)',
+    '',
     '![Android](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white) ![Tests](https://img.shields.io/badge/Versions-Tests%20publics-orange) ![Développement](https://img.shields.io/badge/Statut-En%20développement-blue)',
     '',
     '**Créateur : tikowikoFamily**  ',
