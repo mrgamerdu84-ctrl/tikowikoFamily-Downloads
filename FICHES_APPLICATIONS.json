@@ -131,9 +131,9 @@
     "type_date": "indeterminee"
   },
   "retro-city-gang": {
-    "description": "jeux de gang",
+    "description": "en retard sur le jeu repousser d'un an",
     "publication_verrouillee": true,
-    "sortie": "2027",
+    "sortie": "2028",
     "type_date": "prevue"
   },
   "smoothincreams": {

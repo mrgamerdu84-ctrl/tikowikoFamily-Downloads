@@ -38,6 +38,6 @@ game-booster4k|red
 gang-de-serpent|red
 tikowikoconvertie|brown
 la-ferme-aux-poules|purple
-retro-city-gang|black
 la-jungle-de-l-arcade|green
 beta-retro-city-gang|black
+retro-city-gang|black
