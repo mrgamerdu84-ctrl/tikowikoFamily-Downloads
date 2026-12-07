@@ -131,10 +131,10 @@
     "type_date": "indeterminee"
   },
   "retro-city-gang": {
-    "description": "en retard sur le jeu repousser d'un an",
+    "description": "retard sur le jeu repousser 2028",
     "publication_verrouillee": true,
     "sortie": "2028",
-    "type_date": "prevue"
+    "type_date": "estimee"
   },
   "smoothincreams": {
     "description": "Projet ludique sur le thème des smoothies et des glaces.",
