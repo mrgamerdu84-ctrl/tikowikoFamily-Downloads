@@ -441,24 +441,17 @@ on:
         type: string
         default: ""
       statut:
-        description: "Choisis la couleur / le statut à appliquer à toutes"
+        description: "Choisis le statut à appliquer"
         required: true
-        default: "🟣 Violet — En réflexion"
         type: choice
+        default: "🔵 Bleu — Développement / non publié"
         options:
-          - "💙 Bleu clair — Importé depuis Lovable / à vérifier"
-          - "🟣 Violet — En réflexion"
-          - "🟡 Jaune — Test développeur"
-          - "🟠 Orange — Correction active"
-          - "🔵 Bleu — Développement actif"
-          - "🩷 Rose — Disponible uniquement sur GitHub"
-          - "🟢 Vert — Disponible / test"
-          - "⚪ Gris — Stable pour le moment"
-          - "🟤 Marron — Usage personnel (réservé au créateur)"
+          - "🔵 Bleu — Développement / non publié"
           - "⚫ Noir — Sortie à venir"
-          - "🟧 Abandonné — Développement arrêté"
-          - "🔴 Rouge — Indisponible"
-          - "⚙️ Automatique — Choix automatique"
+          - "🩷 Rose — Disponible uniquement sur GitHub"
+          - "🟢 Vert — Disponible sur Google Play"
+          - "🟤 Marron — Usage personnel (réservé au créateur)"
+          - "🔴 Rouge — Abandonné"
 
 permissions:
   contents: write

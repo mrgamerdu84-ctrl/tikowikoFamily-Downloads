@@ -5,19 +5,12 @@ import re
 from catalog_registry import add_record, load_registry, resolve, unarchive, valid_id, write_registry
 
 COLORS = {
-    "💙 Bleu clair — Importé depuis Lovable / à vérifier": "cyan",
-    "🟣 Violet — En réflexion": "purple",
-    "🟡 Jaune — Test développeur": "yellow",
-    "🟠 Orange — Correction active": "orange",
-    "🔵 Bleu — Développement actif": "blue",
-    "🩷 Rose — Disponible uniquement sur GitHub": "pink",
-    "🟢 Vert — Disponible / test": "green",
-    "⚪ Gris — Stable pour le moment": "gray",
-    "🟤 Marron — Usage personnel (réservé au créateur)": "brown",
+    "🔵 Bleu — Développement / non publié": "blue",
     "⚫ Noir — Sortie à venir": "black",
-    "🟧 Abandonné — Développement arrêté": "abandoned",
-    "🔴 Rouge — Indisponible": "red",
-    "⚙️ Automatique — Choix automatique": "auto",
+    "🩷 Rose — Disponible uniquement sur GitHub": "pink",
+    "🟢 Vert — Disponible sur Google Play": "green",
+    "🟤 Marron — Usage personnel (réservé au créateur)": "brown",
+    "🔴 Rouge — Abandonné": "abandoned",
 }
 FILE = Path("STATUTS_MANUELS.txt")
 
@@ -40,17 +33,14 @@ def change_status(apps, status):
     if not keys or any(not valid_id(key) for key in keys):
         raise ValueError("Choisis une application ou indique son identifiant exact.")
     color = COLORS[status]
-    if color == "auto" and any(is_abandoned(key, records) for key in keys):
-        raise ValueError("Un projet abandonné nécessite un changement de couleur volontaire pour être repris.")
     for key in keys:
         add_record(records, key)
     lines = FILE.read_text(encoding="utf-8").splitlines() if FILE.exists() else []
     kept = [line for line in lines if not line.strip() or line.lstrip().startswith("#")
             or "|" not in line or resolve(line.split("|", 1)[0], records) not in keys]
-    if color != "auto":
-        kept.extend(f"{key}|{color}" for key in keys)
-    # Automatique ou rouge ne réactive pas une application archivée.
-    if color not in {"auto", "red", "abandoned"}:
+    kept.extend(f"{key}|{color}" for key in keys)
+    # Seul un choix volontaire autre qu’abandonné réactive une archive.
+    if color != "abandoned":
         unarchive(set(keys), records)
     FILE.write_text("\n".join(kept).rstrip() + "\n", encoding="utf-8")
     write_registry(records)

@@ -58,15 +58,13 @@ on:
           - "tikoWikoTaxi"
           - "Îlopolis"
       statut:
-        description: "Choisir la diffusion autorisée après contrôle de la date"
+        description: "Choisis le statut à appliquer"
         required: true
         type: choice
         default: "🩷 Rose — Disponible uniquement sur GitHub"
         options:
           - "🩷 Rose — Disponible uniquement sur GitHub"
-          - "🔵 Bleu — Développement actif"
-          - "🟢 Vert — Disponible / test"
-          - "⚪ Gris — Stable pour le moment"
+          - "🟢 Vert — Disponible sur Google Play"
 
 permissions:
   contents: write

@@ -52,7 +52,6 @@ def add_record(records, name, label=None):
 NO_SELECTION = "— Sélectionner une application —"
 NO_APPLICATION = "— Aucune —"
 MENU_WORKFLOWS = (
-    "planifier-sortie.yml",
     "autoriser-sortie.yml",
     "modifier-fiche.yml",
 )
@@ -132,6 +131,12 @@ def refresh_menu():
     if n != 8:
         raise ValueError(f"Menu inattendu : {n} listes au lieu de 8.")
     updates[grouped] = updated
+    planner = directory / "planifier-sortie.yml"
+    planner_content = planner.read_text(encoding="utf-8")
+    updated, n = re.subn(pattern, lambda match: match.group(1) + choice_options(NO_APPLICATION), planner_content)
+    if n != 7:
+        raise ValueError(f"Menu planification inattendu : {n} listes au lieu de 7.")
+    updates[planner] = updated
     for name in MENU_WORKFLOWS:
         path = directory / name
         content = path.read_text(encoding="utf-8")
