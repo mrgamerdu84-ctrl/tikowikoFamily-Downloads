@@ -39,14 +39,14 @@ _Aucun projet dans cette catégorie._
 
 > Une année ou un mois seul reste indicatif. Aucune publication automatique.
 
+
 ### 2028
 
-- **Retro City Gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
-- **BETA retro-city-gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
+- ⚫ Sortie à venir **BETA retro-city-gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
+- ⚫ Sortie à venir **Retro City Gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
 
 ## 🔵 Développement / non publiés
 
-- **La Ferme aux Poules** — En réflexion · 🔒 Indisponible · projet en réflexion
 - **Tikowiko Music V3** — Non publié · statut à préciser · 🔒 APK indisponible
 - **block-riot** — Non publié · statut à préciser · 🔒 APK indisponible
 - **jordan-entreprise-demolition-city** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -71,6 +71,7 @@ _Aucun projet dans cette catégorie._
 - **Gleam Mine Adventure** — Non publié · en sommeil · 🔒 APK indisponible
 - **Grimoix Petit Dragon** — Non publié · statut à préciser · 🔒 APK indisponible
 - **L'Attaque des Dieux** — Non publié · statut à préciser · 🔒 APK indisponible
+- **La Ferme aux Poules** — En réflexion · 🔒 Indisponible · projet en réflexion
 - **My Taxi World** — Non publié · en sommeil · 🔒 APK indisponible
 - **N-on Jetons** — Non publié · en sommeil · 🔒 APK indisponible
 - **Planète Sharky** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -116,7 +117,6 @@ _Aucun projet dans cette catégorie._
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 27 jour(s). | 10/11/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser sortie 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
-| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🔵 En réflexion | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | — | — | 0 | 🔒 Indisponible · projet en réflexion | 🤔 Projet en suspens |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **block-riot**<br><code>block-riot</code> | 🔵 Non publié · statut à préciser | Projet de jeu Block Riot ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🔵 Non publié · statut à préciser | Simulation d’entreprise de démolition en ville. | À déterminer | Nouvelle APK en attente de validation du créateur. | 27/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -141,6 +141,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Gleam Mine Adventure**<br><code>gleam-mine-adventure</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Grimoix Petit Dragon**<br><code>grimoix-petit-dragon</code> | 🔵 Non publié · statut à préciser | Projet de jeu dans un univers fantastique de petit dragon. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
+| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🔵 En réflexion | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | — | — | 0 | 🔒 Indisponible · projet en réflexion | 🤔 Projet en suspens |
 | 🎮 **My Taxi World**<br><code>my-taxi-world-les-rue-sont-nous-bc60a008</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **N-on Jetons**<br><code>n-on-jetons-</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Planète Sharky**<br><code>planete-sharky-game</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’aventure et de simulation. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
