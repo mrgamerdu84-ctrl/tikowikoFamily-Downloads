@@ -390,7 +390,7 @@ for repo_name, display_name in apps.items():
         color_icon, progress_label = ("🟢", "Disponible sur Google Play") if store_info and not locked else ("🔵", "Google Play · accès non confirmé")
     elif color_key == "pink" and (locked or not release or not apk or release.get("draft")):
         color_icon, progress_label = "🔵", "GitHub · publication en attente"
-    if locked and not is_archived and color_key not in ("brown", "abandoned"):
+    if locked and entry.get("sortie") and not is_archived and color_key not in ("brown", "abandoned"):
         color_icon, progress_label = "⚫", "Sortie à venir"
 
     ts = release_timestamp(release)
@@ -436,7 +436,7 @@ for repo_name, display_name in apps.items():
             "date": formatted_date(release.get("published_at") or release.get("updated_at")) if release else "—",
             "size": "—",
             "download": "🔒 Sortie verrouillée · aucun téléchargement public",
-            "details": "📅 Disponible uniquement après la période annoncée et l’autorisation du créateur",
+            "details": "📅 Disponible uniquement après la période annoncée et l’autorisation du créateur" if entry.get("sortie") or color_key == "black" else "🔒 Aucune date annoncée · nouvelle planification et autorisation nécessaires",
             "downloads": 0,
             "ready": False,
             "download_blocked": True,
@@ -675,7 +675,7 @@ catalog += [
     '',
     'Pour réactiver un projet en sommeil ou abandonné, choisir volontairement un autre statut dans **Actions → Changer le statut de plusieurs applications**. Aucune APK supprimée n’est recréée.',
     '',
-    'Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.',
+    'Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Pour retirer une prévision, écrire `annuler` dans le champ date et laisser la description vide. Les jeux sans sortie prévue restent inchangés ; les APK des sorties annulées restent privées. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.',
     '',
     'Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.',
     '',

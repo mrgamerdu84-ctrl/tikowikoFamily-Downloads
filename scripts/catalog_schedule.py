@@ -3,8 +3,8 @@ import argparse
 import json
 import os
 from catalog_metadata import FILE, load_metadata, release_start, today_paris, update, normalize_release_date
-from catalog_registry import load_registry, resolve, valid_id, NO_APPLICATION, NO_SELECTION
-from catalog_status import change_status, is_abandoned
+from catalog_registry import load_registry, resolve, valid_id, archived_keys, NO_APPLICATION, NO_SELECTION
+from catalog_status import change_status, is_abandoned, FILE as STATUS_FILE
 
 PLANNED = "⚫ Noir — Sortie à venir"
 PUBLIC = {
@@ -22,12 +22,51 @@ def plan(app, value, kind, description=""):
     update(key, description, value, kind)
     change_status([key], PLANNED)
 
+def cancel_many(keys, registry):
+    records = load_metadata()
+    archived = archived_keys(registry)
+    statuses = {}
+    if STATUS_FILE.exists():
+        for line in STATUS_FILE.read_text(encoding="utf-8").splitlines():
+            if line.lstrip().startswith("#") or "|" not in line:
+                continue
+            name, color = line.split("|", 1)
+            statuses[resolve(name, registry)] = color.strip().lower()
+    to_blue = []
+    cancelled = 0
+    for key in keys:
+        previous = records.get(key, {})
+        status = statuses.get(key)
+        # Aucun changement si le jeu n'a pas de sortie à annuler.
+        if not previous.get("sortie") and status != "black":
+            continue
+        entry = dict(previous)
+        entry.update(sortie=None, type_date="indeterminee", publication_verrouillee=True)
+        records[key] = entry
+        cancelled += 1
+        # Préserver les archives et les décisions personnel/abandonné.
+        if key not in archived and status not in {"brown", "abandoned"}:
+            to_blue.append(key)
+    if cancelled:
+        FILE.write_text(json.dumps(records, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    if to_blue:
+        change_status(to_blue, "🔵 Bleu — Développement / non publié")
+    print(f"{cancelled} sortie(s) annulée(s) ; {len(keys)-cancelled} sans date à annuler. Aucune APK publiée.")
+
+
 def plan_many(apps, value, kind, description=""):
     registry = load_registry()
     keys = list(dict.fromkeys(resolve(app, registry) for app in apps
                              if app.strip() and app not in (NO_APPLICATION, NO_SELECTION)))
     if not keys or any(key not in registry for key in keys):
         raise ValueError("Sélectionne au moins une application existante dans les listes.")
+    if value.strip().casefold() in {"annuler", "-"}:
+        if description.strip():
+            raise ValueError("Pour annuler une sortie, écris annuler dans le champ date et laisse la description vide.")
+        cancel_many(keys, registry)
+        return
+    if description.strip().casefold() == "annuler":
+        raise ValueError("Annulation non effectuée : pour retirer les dates, écris annuler dans le champ date, puis vide la description. Pour planifier, conserve la date et vide la description.")
     if kind not in {"estimee", "prevue"}:
         raise ValueError("Précise si la date est estimée ou prévue.")
     value = normalize_release_date(value)

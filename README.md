@@ -187,7 +187,7 @@ Le Builder détecte régulièrement les projets anciens et nouveaux, même sans 
 
 Pour réactiver un projet en sommeil ou abandonné, choisir volontairement un autre statut dans **Actions → Changer le statut de plusieurs applications**. Aucune APK supprimée n’est recréée.
 
-Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.
+Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Pour retirer une prévision, écrire `annuler` dans le champ date et laisser la description vide. Les jeux sans sortie prévue restent inchangés ; les APK des sorties annulées restent privées. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.
 
 Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.
 
