@@ -8,13 +8,17 @@
 
 ## Un projet indépendant, porté par la passion
 
-tikowikoFamily est un projet indépendant de création de jeux et d’applications Android. Je suis actuellement le seul créateur à gérer les idées, les univers, les fonctionnalités, les essais et le suivi des projets.
+tikowikoFamily est un projet indépendant français de création de jeux et d’applications Android, développé en France. Je suis actuellement le seul créateur à gérer les idées, les univers, les fonctionnalités, les essais et le suivi des projets.
 
 Je débute en programmation et je ne maîtrise pas encore le code. Je m’appuie sur des outils d’assistance à la création et à la programmation pour donner vie à mes idées. Je souhaite progresser et améliorer la qualité technique de mes réalisations avec des personnes qui possèdent de véritables compétences en développement.
 
 ## Recherche de collaborateurs techniques
 
 Je recherche des contributeurs sérieux, respectueux et motivés, capables de coder et d’expliquer leurs solutions de manière accessible.
+
+### 🇫🇷 Langue de collaboration : français
+
+Le français est ma langue de travail. Je n’ai pas suffisamment d’expérience dans les autres langues pour assurer des échanges techniques dans de bonnes conditions. Je recherche donc en priorité des développeurs francophones, qu’ils résident en France ou ailleurs, capables de communiquer et de documenter leurs contributions en français.
 
 Les compétences particulièrement utiles sont :
 
