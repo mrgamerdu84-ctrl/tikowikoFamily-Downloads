@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**47 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 37 non publiés / développement · 7 personnels · 0 abandonnés · 0 téléchargements APK**
+**48 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 38 non publiés / développement · 7 personnels · 0 abandonnés · 0 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -82,6 +82,7 @@ _Aucun projet dans cette catégorie._
 - **TikoWiko Aviator** — Non publié · en sommeil · 🔒 APK indisponible
 - **Tikowiko City** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Family Games** — Non publié · en sommeil · 🔒 APK indisponible
+- **Tikowikoai** — Non publié · statut à préciser · 🔒 APK indisponible
 - **tikoWikoTaxi** — Non publié · en sommeil · 🔒 APK indisponible
 - **Îlopolis** — Non publié · en sommeil · 🔒 APK indisponible
 
@@ -152,6 +153,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City**<br><code>tikowikocity</code> | 🔵 Non publié · statut à préciser | Projet de jeu dans un univers urbain. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Family Games**<br><code>tikowikofamilygames</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
+| 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **tikoWikoTaxi**<br><code>tikowiko-taxi-</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Îlopolis**<br><code>ilopolis</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
