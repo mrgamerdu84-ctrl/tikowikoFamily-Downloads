@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**48 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 38 non publiés / développement · 7 personnels · 0 abandonnés · 0 téléchargements APK**
+**48 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 38 non publiés / développement · 7 personnels · 0 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -115,7 +115,7 @@ _Aucun projet dans cette catégorie._
 
 | Application | Statut | Description | Sortie prévisionnelle | Pourquoi cette couleur ? | Mise à jour | Taille | Téléchargements | Télécharger | Détails |
 |---|---|---|---|---|---:|---:|---:|---|---|
-| 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 10 jour(s). | 11/12/2026 | 43.0 Mo | 0 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
+| 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 11 jour(s). | 11/12/2026 | 43.0 Mo | 1 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser sortie 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -166,7 +166,7 @@ _Aucun projet dans cette catégorie._
 
 ## 📊 Statistiques
 
-- **Téléchargements APK comptabilisés par GitHub : 0**
+- **Téléchargements APK comptabilisés par GitHub : 1**
 - Les compteurs sont actualisés automatiquement plusieurs fois par jour.
 - Les statistiques par pays ne sont pas encore affichées : GitHub ne fournit pas directement le pays des téléchargements de Releases.
 
