@@ -47,6 +47,8 @@ _Aucun projet dans cette catégorie._
 
 ## 🔵 Développement / non publiés
 
+- **Tikowiko Music** — Non publié · statut à préciser · 🔒 APK indisponible
+- **Tikowiko Music V2** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Music V3** — Non publié · statut à préciser · 🔒 APK indisponible
 - **block-riot** — Non publié · statut à préciser · 🔒 APK indisponible
 - **jordan-entreprise-demolition-city** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -59,9 +61,7 @@ _Aucun projet dans cette catégorie._
 - **La Petite Boulangerie** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Pousseville** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Delivery** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Music** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tiko Express** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Music V2** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Batterie Super Intelligente** — Non publié · en sommeil · 🔒 APK indisponible
 - **Chicken Coop Charm** — Non publié · en sommeil · 🔒 APK indisponible
@@ -118,6 +118,8 @@ _Aucun projet dans cette catégorie._
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 18 jour(s). | 11/12/2026 | 43.0 Mo | 1 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser sortie 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
+| 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🔵 Non publié · statut à préciser | Lecteur musical Android, première édition. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
+| 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🔵 Non publié · statut à préciser | Deuxième édition du lecteur musical Android. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **block-riot**<br><code>block-riot</code> | 🔵 Non publié · statut à préciser | Projet de jeu Block Riot ; détails de gameplay à confirmer. | À déterminer | Application déclarée indisponible par le créateur. | 29/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🔵 Non publié · statut à préciser | Simulation d’entreprise de démolition en ville. | À déterminer | Nouvelle APK en attente de validation du créateur. | 27/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -130,9 +132,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔵 Non publié · statut à préciser | Jeu autour de l’univers de la boulangerie. | À déterminer | Application déclarée indisponible par le créateur. | 13/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Pousseville**<br><code>pousseville</code> | 🔵 Non publié · statut à préciser | Projet de jeu de développement et d’aménagement d’une ville. | À déterminer | Application déclarée indisponible par le créateur. | 08/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Delivery**<br><code>tikowikodelivery</code> | 🔵 Non publié · statut à préciser | Jeu de livraison et de déplacements. | À déterminer | Application déclarée indisponible par le créateur. | 07/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🔵 Non publié · statut à préciser | Lecteur musical Android, première édition. | À déterminer | Application déclarée indisponible par le créateur. | 07/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tiko Express**<br><code>tiko-express</code> | 🔵 Non publié · statut à préciser | Simulation de transport et de livraison. | À déterminer | Application déclarée indisponible par le créateur. | 30/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🔵 Non publié · statut à préciser | Deuxième édition du lecteur musical Android. | À déterminer | Application déclarée indisponible par le créateur. | 29/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Batterie Super Intelligente**<br><code>batterie-super-intelligente</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Chicken Coop Charm**<br><code>chicken-coop-charm</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
