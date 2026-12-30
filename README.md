@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**48 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 38 non publiés / développement · 7 personnels · 0 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 39 non publiés / développement · 7 personnels · 0 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -79,6 +79,7 @@ _Aucun projet dans cette catégorie._
 - **Snack Attack** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Super Winner de la Fortune** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tapas Fiesta** — Non publié · statut à préciser · 🔒 APK indisponible
+- **Tikowiko 3D** — Non publié · statut à préciser · 🔒 APK indisponible
 - **TikoWiko Aviator** — Non publié · en sommeil · 🔒 APK indisponible
 - **Tikowiko City** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Family Games** — Non publié · en sommeil · 🔒 APK indisponible
@@ -150,6 +151,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Snack Attack**<br><code>snack-attack-</code> | 🔵 Non publié · statut à préciser | Projet ludique sur le thème des snacks. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Super Winner de la Fortune**<br><code>super-winner-de-la-fortune</code> | 🔵 Non publié · statut à préciser | Projet de jeu sur le thème de la fortune et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tapas Fiesta**<br><code>tapas-fiesta</code> | 🔵 Non publié · statut à préciser | Projet ludique autour de la cuisine et des tapas. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
+| 🎮 **Tikowiko 3D**<br><code>tikowiko-3d</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City**<br><code>tikowikocity</code> | 🔵 Non publié · statut à préciser | Projet de jeu dans un univers urbain. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Family Games**<br><code>tikowikofamilygames</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
