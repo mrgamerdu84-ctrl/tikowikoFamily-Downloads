@@ -7,7 +7,6 @@
 
 TikowikoMusic|red
 TikowikoMusicV2|red
-tikowikocity|red
 pousseville|red
 tiko-express|red
 histoire-pour-enfants|red
@@ -23,13 +22,10 @@ TikowikoMusicV3|red
 super-winner-de-la-fortune|red
 snack-attack-|red
 tikowikocosystme|red
-tikowikodelivery|red
 tikowikointelligent-|brown
 tikowiko-agenda-budg-taire|brown
 divertissement-zen-|brown
 proxyvpn|brown
-tikowiko-anti-virus-|brown
-tikowiko-security|brown
 block-riot|red
 bloqs|red
 cantilune|red
@@ -42,3 +38,11 @@ la-ferme-aux-poules|purple
 la-jungle-de-l-arcade|green
 beta-retro-city-gang|black
 retro-city-gang|black
+ilopolis|brown
+tikowiko-taxi-|brown
+tikowiko-security|brown
+tikowikofamilygames|brown
+tikowikodelivery|brown
+tikowikocity|brown
+tikowiko-aviator|brown
+tikowiko-anti-virus-|brown

@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 39 non publiés / développement · 7 personnels · 0 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 33 non publiés / développement · 13 personnels · 0 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -60,7 +60,6 @@ _Aucun projet dans cette catégorie._
 - **Jackpot Sucré Casino** — Non publié · statut à préciser · 🔒 APK indisponible
 - **La Petite Boulangerie** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Pousseville** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Delivery** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tiko Express** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Batterie Super Intelligente** — Non publié · en sommeil · 🔒 APK indisponible
@@ -80,22 +79,23 @@ _Aucun projet dans cette catégorie._
 - **Super Winner de la Fortune** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tapas Fiesta** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko 3D** — Non publié · statut à préciser · 🔒 APK indisponible
-- **TikoWiko Aviator** — Non publié · en sommeil · 🔒 APK indisponible
-- **Tikowiko City** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Family Games** — Non publié · en sommeil · 🔒 APK indisponible
 - **Tikowikoai** — Non publié · statut à préciser · 🔒 APK indisponible
-- **tikoWikoTaxi** — Non publié · en sommeil · 🔒 APK indisponible
-- **Îlopolis** — Non publié · en sommeil · 🔒 APK indisponible
 
 ## 🟤 Applications personnelles
 
 - **Tikowikoconvertie** — Usage personnel · 🟤 Réservée au créateur
 - **ProxyVpn** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko Delivery** — Usage personnel · 🟤 Réservée au créateur
 - **Divertissement Zen +** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Agenda Budgétaire** — Usage personnel · 🟤 Réservée au créateur
 - **TikoWiko Anti-virus** — Usage personnel · 🟤 Réservée au créateur
+- **TikoWiko Aviator** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko City** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko Family Games** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Intelligent** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Security** — Usage personnel · 🟤 Réservée au créateur
+- **tikoWikoTaxi** — Usage personnel · 🟤 Réservée au créateur
+- **Îlopolis** — Usage personnel · 🟤 Réservée au créateur
 
 ## 🔴 Projets abandonnés
 
@@ -132,7 +132,6 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Jackpot Sucré Casino**<br><code>jackpot-sucr-casino</code> | 🔵 Non publié · statut à préciser | Jeu sur le thème du casino et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | 15/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔵 Non publié · statut à préciser | Jeu autour de l’univers de la boulangerie. | À déterminer | Application déclarée indisponible par le créateur. | 13/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Pousseville**<br><code>pousseville</code> | 🔵 Non publié · statut à préciser | Projet de jeu de développement et d’aménagement d’une ville. | À déterminer | Application déclarée indisponible par le créateur. | 08/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Delivery**<br><code>tikowikodelivery</code> | 🔵 Non publié · statut à préciser | Jeu de livraison et de déplacements. | À déterminer | Application déclarée indisponible par le créateur. | 07/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tiko Express**<br><code>tiko-express</code> | 🔵 Non publié · statut à préciser | Simulation de transport et de livraison. | À déterminer | Application déclarée indisponible par le créateur. | 30/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Batterie Super Intelligente**<br><code>batterie-super-intelligente</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -152,19 +151,20 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Super Winner de la Fortune**<br><code>super-winner-de-la-fortune</code> | 🔵 Non publié · statut à préciser | Projet de jeu sur le thème de la fortune et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tapas Fiesta**<br><code>tapas-fiesta</code> | 🔵 Non publié · statut à préciser | Projet ludique autour de la cuisine et des tapas. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko 3D**<br><code>tikowiko-3d</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko City**<br><code>tikowikocity</code> | 🔵 Non publié · statut à préciser | Projet de jeu dans un univers urbain. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Family Games**<br><code>tikowikofamilygames</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **tikoWikoTaxi**<br><code>tikowiko-taxi-</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Îlopolis**<br><code>ilopolis</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko Delivery**<br><code>tikowikodelivery</code> | 🟤 Usage personnel | Jeu de livraison et de déplacements. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 07/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Divertissement Zen +**<br><code>divertissement-zen-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Agenda Budgétaire**<br><code>tikowiko-agenda-budg-taire</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **TikoWiko Anti-virus**<br><code>tikowiko-anti-virus-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko City**<br><code>tikowikocity</code> | 🟤 Usage personnel | Projet de jeu dans un univers urbain. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko Family Games**<br><code>tikowikofamilygames</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Intelligent**<br><code>tikowikointelligent-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Security**<br><code>tikowiko-security</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **tikoWikoTaxi**<br><code>tikowiko-taxi-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Îlopolis**<br><code>ilopolis</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 
 ## 📊 Statistiques
 
