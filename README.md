@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 19 non publiés / développement · 27 personnels · 0 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 12 non publiés / développement · 26 personnels · 8 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -51,16 +51,9 @@ _Aucun projet dans cette catégorie._
 - **Tikowiko Music V2** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Music V3** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Histoire pour Enfants** — Non publié · statut à préciser · 🔒 APK indisponible
-- **pole-nord-magique** — Non publié · statut à préciser · 🔒 APK indisponible
-- **La Petite Boulangerie** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Pousseville** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tiko Express** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
 - **L'Attaque des Dieux** — Non publié · statut à préciser · 🔒 APK indisponible
-- **My Taxi World** — Non publié · en sommeil · 🔒 APK indisponible
-- **N-on Jetons** — Non publié · en sommeil · 🔒 APK indisponible
-- **Planète Sharky** — Non publié · statut à préciser · 🔒 APK indisponible
-- **SmoothinCreams** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Snack Attack** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Super Winner de la Fortune** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tapas Fiesta** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -73,7 +66,6 @@ _Aucun projet dans cette catégorie._
 - **block-riot** — Usage personnel · 🟤 Réservée au créateur
 - **jordan-entreprise-demolition-city** — Usage personnel · 🟤 Réservée au créateur
 - **Bloqs Builder** — Usage personnel · 🟤 Réservée au créateur
-- **ProxyVpn** — Usage personnel · 🟤 Réservée au créateur
 - **cantilune** — Usage personnel · 🟤 Réservée au créateur
 - **Ecosylune** — Usage personnel · 🟤 Réservée au créateur
 - **Jackpot Sucré Casino** — Usage personnel · 🟤 Réservée au créateur
@@ -99,7 +91,14 @@ _Aucun projet dans cette catégorie._
 
 ## 🔴 Projets abandonnés
 
-_Aucun projet dans cette catégorie._
+- **pole-nord-magique** — Abandonné · 🔒 Indisponible · développement abandonné
+- **ProxyVpn** — Abandonné · 🔒 Indisponible · développement abandonné
+- **La Petite Boulangerie** — Abandonné · 🔒 Indisponible · développement abandonné
+- **Pousseville** — Abandonné · 🔒 Indisponible · développement abandonné
+- **My Taxi World** — Abandonné · 🔒 Indisponible · développement abandonné
+- **N-on Jetons** — Abandonné · 🔒 Indisponible · développement abandonné
+- **Planète Sharky** — Abandonné · 🔒 Indisponible · développement abandonné
+- **SmoothinCreams** — Abandonné · 🔒 Indisponible · développement abandonné
 
 ## Les six statuts
 
@@ -123,16 +122,9 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🔵 Non publié · statut à préciser | Deuxième édition du lecteur musical Android. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔵 Non publié · statut à préciser | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **pole-nord-magique**<br><code>pole-nord-magique</code> | 🔵 Non publié · statut à préciser | Projet ludique dans l’univers magique du pôle Nord. | À déterminer | Nouvelle APK en attente de validation du créateur. | 25/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔵 Non publié · statut à préciser | Jeu autour de l’univers de la boulangerie. | À déterminer | Application déclarée indisponible par le créateur. | 13/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Pousseville**<br><code>pousseville</code> | 🔵 Non publié · statut à préciser | Projet de jeu de développement et d’aménagement d’une ville. | À déterminer | Application déclarée indisponible par le créateur. | 08/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tiko Express**<br><code>tiko-express</code> | 🔵 Non publié · statut à préciser | Simulation de transport et de livraison. | À déterminer | Application déclarée indisponible par le créateur. | 30/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **My Taxi World**<br><code>my-taxi-world-les-rue-sont-nous-bc60a008</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **N-on Jetons**<br><code>n-on-jetons-</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Planète Sharky**<br><code>planete-sharky-game</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’aventure et de simulation. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **SmoothinCreams**<br><code>smoothincreams</code> | 🔵 Non publié · statut à préciser | Projet ludique sur le thème des smoothies et des glaces. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Snack Attack**<br><code>snack-attack-</code> | 🔵 Non publié · statut à préciser | Projet ludique sur le thème des snacks. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Super Winner de la Fortune**<br><code>super-winner-de-la-fortune</code> | 🔵 Non publié · statut à préciser | Projet de jeu sur le thème de la fortune et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tapas Fiesta**<br><code>tapas-fiesta</code> | 🔵 Non publié · statut à préciser | Projet ludique autour de la cuisine et des tapas. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -142,7 +134,6 @@ _Aucun projet dans cette catégorie._
 | 🎮 **block-riot**<br><code>block-riot</code> | 🟤 Usage personnel | Projet de jeu Block Riot ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 29/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🟤 Usage personnel | Simulation d’entreprise de démolition en ville. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 27/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Bloqs Builder**<br><code>bloqs</code> | 🟤 Usage personnel | Jeu de construction et d’aventure avec création de bâtiments et progression. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 25/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
-| 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **cantilune**<br><code>cantilune</code> | 🟤 Usage personnel | Projet de jeu dans l’univers de Cantilune ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 18/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Ecosylune**<br><code>tikowikocosystme</code> | 🟤 Usage personnel | Projet de jeu Ecosylune ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Jackpot Sucré Casino**<br><code>jackpot-sucr-casino</code> | 🟤 Usage personnel | Jeu sur le thème du casino et des récompenses virtuelles. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
@@ -165,6 +156,14 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Tikowiko Security**<br><code>tikowiko-security</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **tikoWikoTaxi**<br><code>tikowiko-taxi-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Îlopolis**<br><code>ilopolis</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **pole-nord-magique**<br><code>pole-nord-magique</code> | 🔴 Abandonné | Projet ludique dans l’univers magique du pôle Nord. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | 25/10/2026 | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🔴 Abandonné | Application Android de filtrage DNS local utilisant une connexion VPN. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | 19/10/2026 | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔴 Abandonné | Jeu autour de l’univers de la boulangerie. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | 13/10/2026 | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **Pousseville**<br><code>pousseville</code> | 🔴 Abandonné | Projet de jeu de développement et d’aménagement d’une ville. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | 08/10/2026 | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **My Taxi World**<br><code>my-taxi-world-les-rue-sont-nous-bc60a008</code> | 🔴 Abandonné | Ancien projet du catalogue ; description à compléter. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **N-on Jetons**<br><code>n-on-jetons-</code> | 🔴 Abandonné | Ancien projet du catalogue ; description à compléter. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **Planète Sharky**<br><code>planete-sharky-game</code> | 🔴 Abandonné | Projet de jeu d’aventure et de simulation. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **SmoothinCreams**<br><code>smoothincreams</code> | 🔴 Abandonné | Projet ludique sur le thème des smoothies et des glaces. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
 
 ## 📊 Statistiques
 

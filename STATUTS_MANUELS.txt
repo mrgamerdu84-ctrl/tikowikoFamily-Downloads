@@ -7,13 +7,9 @@
 
 TikowikoMusic|red
 TikowikoMusicV2|red
-pousseville|red
 tiko-express|red
 histoire-pour-enfants|red
-planete-sharky-game|red
-la-petite-boulangerie|red
 tikowikocitybulder|red
-SmoothinCreams|red
 tapas-fiesta|red
 l-attaque-des-dieux|red
 TikowikoMusicV3|red
@@ -21,7 +17,6 @@ super-winner-de-la-fortune|red
 snack-attack-|red
 tikowikointelligent-|brown
 tikowiko-agenda-budg-taire|brown
-proxyvpn|brown
 tikowikoconvertie|brown
 la-jungle-de-l-arcade|green
 beta-retro-city-gang|black
@@ -49,3 +44,11 @@ grimoix-petit-dragon|brown
 jackpot-sucr-casino|brown
 jordan-entreprise-demolition-city|brown
 la-ferme-aux-poules|brown
+la-petite-boulangerie|abandoned
+my-taxi-world-les-rue-sont-nous-bc60a008|abandoned
+n-on-jetons-|abandoned
+planete-sharky-game|abandoned
+pole-nord-magique|abandoned
+pousseville|abandoned
+proxyvpn|abandoned
+smoothincreams|abandoned
