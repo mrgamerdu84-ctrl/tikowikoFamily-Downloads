@@ -52,3 +52,5 @@ tikowikomusicv2|brown
 tikowikomusic|brown
 tikowikoconvertie|brown
 tikowikointelligent-|brown
+tikowiko-3d|brown
+tikowikoai|abandoned
