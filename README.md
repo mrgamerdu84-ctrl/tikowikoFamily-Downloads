@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 6 non publiés / développement · 27 personnels · 13 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 4 non publiés / développement · 28 personnels · 14 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -51,8 +51,6 @@ _Aucun projet dans cette catégorie._
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
 - **L'Attaque des Dieux** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tapas Fiesta** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko 3D** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowikoai** — Non publié · statut à préciser · 🔒 APK indisponible
 
 ## 🟤 Applications personnelles
 
@@ -76,6 +74,7 @@ _Aucun projet dans cette catégorie._
 - **Gleam Mine Adventure** — Usage personnel · 🟤 Réservée au créateur
 - **Grimoix Petit Dragon** — Usage personnel · 🟤 Réservée au créateur
 - **La Ferme aux Poules** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko 3D** — Usage personnel · 🟤 Réservée au créateur
 - **TikoWiko Aviator** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko City** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Family Games** — Usage personnel · 🟤 Réservée au créateur
@@ -99,6 +98,7 @@ _Aucun projet dans cette catégorie._
 - **Super Winner de la Fortune** — Abandonné · 🔒 Indisponible · développement abandonné
 - **Tikowiko Agenda Budgétaire** — Abandonné · 🔒 Indisponible · développement abandonné
 - **TikoWiko Anti-virus** — Abandonné · 🔒 Indisponible · développement abandonné
+- **Tikowikoai** — Abandonné · 🔒 Indisponible · développement abandonné
 
 ## Les six statuts
 
@@ -122,8 +122,6 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tapas Fiesta**<br><code>tapas-fiesta</code> | 🔵 Non publié · statut à préciser | Projet ludique autour de la cuisine et des tapas. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko 3D**<br><code>tikowiko-3d</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🟤 Usage personnel | Lecteur musical Android, première édition. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 30/12/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🟤 Usage personnel | Deuxième édition du lecteur musical Android. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 30/12/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🟤 Usage personnel | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 25/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
@@ -144,6 +142,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Gleam Mine Adventure**<br><code>gleam-mine-adventure</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Grimoix Petit Dragon**<br><code>grimoix-petit-dragon</code> | 🟤 Usage personnel | Projet de jeu dans un univers fantastique de petit dragon. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🟤 Usage personnel | Jeu de simulation de ferme et d’élevage de poules. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko 3D**<br><code>tikowiko-3d</code> | 🟤 Usage personnel | Description à compléter | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko City**<br><code>tikowikocity</code> | 🟤 Usage personnel | Projet de jeu dans un univers urbain. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Family Games**<br><code>tikowikofamilygames</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
@@ -164,6 +163,7 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Super Winner de la Fortune**<br><code>super-winner-de-la-fortune</code> | 🔴 Abandonné | Projet de jeu sur le thème de la fortune et des récompenses virtuelles. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
 | 🎮 **Tikowiko Agenda Budgétaire**<br><code>tikowiko-agenda-budg-taire</code> | 🔴 Abandonné | Ancien projet du catalogue ; description à compléter. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
 | 🎮 **TikoWiko Anti-virus**<br><code>tikowiko-anti-virus-</code> | 🔴 Abandonné | Ancien projet du catalogue ; description à compléter. | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
+| 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔴 Abandonné | Description à compléter | Sortie abandonnée | Développement arrêté par décision du créateur ; aucune sortie publique annoncée. | — | — | 0 | 🔒 Indisponible · développement abandonné | Développement arrêté · reprise uniquement sur décision du créateur |
 
 ## 📊 Statistiques
 
