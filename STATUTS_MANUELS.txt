@@ -7,16 +7,12 @@
 
 TikowikoMusic|red
 TikowikoMusicV2|red
-tiko-express|red
 histoire-pour-enfants|red
 tikowikocitybulder|red
 tapas-fiesta|red
 l-attaque-des-dieux|red
 TikowikoMusicV3|red
-super-winner-de-la-fortune|red
-snack-attack-|red
 tikowikointelligent-|brown
-tikowiko-agenda-budg-taire|brown
 tikowikoconvertie|brown
 la-jungle-de-l-arcade|green
 beta-retro-city-gang|black
@@ -28,7 +24,6 @@ tikowikofamilygames|brown
 tikowikodelivery|brown
 tikowikocity|brown
 tikowiko-aviator|brown
-tikowiko-anti-virus-|brown
 batterie-super-intelligente|brown
 block-riot|brown
 bloqs|brown
@@ -52,3 +47,8 @@ pole-nord-magique|abandoned
 pousseville|abandoned
 proxyvpn|abandoned
 smoothincreams|abandoned
+snack-attack-|abandoned
+super-winner-de-la-fortune|abandoned
+tiko-express|abandoned
+tikowiko-agenda-budg-taire|abandoned
+tikowiko-anti-virus-|abandoned
