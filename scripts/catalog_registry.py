@@ -11,7 +11,6 @@ ALIASES = {
     "la-petite-boulangerie-refonte": "la-petite-boulangerie",
     "tikowikocitybulder-": "tikowikocitybulder",
     "tikowikoexpress-": "tiko-express",
-    "html-vers-apk-application": "tikowikoconvertie",
     "retro-city-gang-gps-v9-unifie": "beta-retro-city-gang",
     "retrocitygang": "retro-city-gang",
 }
@@ -159,18 +158,4 @@ def refresh_menu():
         path.write_text(updated, encoding="utf-8")
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--merge", type=Path)
-    parser.add_argument("--menu", action="store_true")
-    parser.add_argument("--archive")
-    args = parser.parse_args()
-    if args.merge:
-        records = load_registry()
-        values = json.loads(args.merge.read_text(encoding="utf-8"))
-        for value in values:
-            add_record(records, value)
-        write_registry(records)
-    if args.archive:
-        archive(args.archive)
-    if args.menu:
-        refresh_menu()
+    raise SystemExit("Inventaire public en lecture seule. Gérer les applications dans le Builder privé.")

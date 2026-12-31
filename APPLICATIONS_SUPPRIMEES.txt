@@ -1,8 +1,3 @@
-# Applications en sommeil (anciennes applications supprimées).
-# Elles restent visibles en ROUGE et leurs APK restent masquées.
-# Le catalogue ne supprime ni sources ni releases.
-# Pour réveiller un projet, choisir explicitement une autre couleur via Actions.
-# Rouge et Automatique ne réveillent jamais une archive.
-
+# Projection publique ; gestion dans le Builder privé.
 my-taxi-world-les-rue-sont-nous-bc60a008
-N-on-Jetons-
+n-on-jetons-

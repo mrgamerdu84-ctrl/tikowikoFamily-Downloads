@@ -40,9 +40,10 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Générer le catalogue depuis les Releases
+      - name: Actualiser uniquement les fiches publiques
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          CATALOG_METADATA_ONLY: "1"
         run: python3 scripts/update_catalog.py
 
       - name: Publier le catalogue

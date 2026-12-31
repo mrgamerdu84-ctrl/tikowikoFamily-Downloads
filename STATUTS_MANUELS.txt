@@ -1,59 +1,25 @@
-# Statuts manuels choisis par le créateur
-# Format : application|couleur
-# Nouveaux statuts : blue, black, pink, green, itch, brown, abandoned.
-# Les anciens codes red/cyan/purple/yellow/orange/gray restent privés et affichés en bleu.
-# Changer volontairement le statut depuis Actions.
-#
-
-histoire-pour-enfants|red
-tikowikocitybulder|red
-tapas-fiesta|red
-l-attaque-des-dieux|red
-la-jungle-de-l-arcade|green
+# Projection publique des statuts ; gestion dans le Builder privé.
 beta-retro-city-gang|black
-retro-city-gang|black
-ilopolis|brown
-tikowiko-taxi-|brown
-tikowiko-security|brown
-tikowikofamilygames|brown
-tikowikodelivery|brown
-tikowikocity|brown
-tikowiko-aviator|brown
-batterie-super-intelligente|brown
-block-riot|brown
-bloqs|brown
-cantilune|brown
-chicken-coop-charm|brown
-clandestin-arcade-manager|brown
-divertissement-zen-|brown
-tikowikocosystme|brown
-game-booster4k|brown
-gang-de-serpent|brown
-gleam-mine-adventure|brown
-grimoix-petit-dragon|brown
-jackpot-sucr-casino|brown
-jordan-entreprise-demolition-city|brown
-la-ferme-aux-poules|brown
+histoire-pour-enfants|red
+l-attaque-des-dieux|red
+la-course-des-amis-de-tikowiko|itch
+la-jungle-de-l-arcade|green
 la-petite-boulangerie|abandoned
+le-village-des-petits-citronniers|itch
+mon-cinema-tikowiko|black
 my-taxi-world-les-rue-sont-nous-bc60a008|abandoned
 n-on-jetons-|abandoned
 planete-sharky-game|abandoned
 pole-nord-magique|abandoned
 pousseville|abandoned
 proxyvpn|abandoned
+retro-city-gang|black
 smoothincreams|abandoned
 snack-attack-|abandoned
 super-winner-de-la-fortune|abandoned
+tapas-fiesta|red
 tiko-express|abandoned
 tikowiko-agenda-budg-taire|abandoned
 tikowiko-anti-virus-|abandoned
-tikowikomusicv3|brown
-tikowikomusicv2|brown
-tikowikomusic|brown
-tikowikoconvertie|brown
-tikowikointelligent-|brown
-tikowiko-3d|brown
 tikowikoai|abandoned
-la-course-des-amis-de-tikowiko|itch
-le-village-des-petits-citronniers|itch
-mon-cinema-tikowiko|black
+tikowikocitybulder|red

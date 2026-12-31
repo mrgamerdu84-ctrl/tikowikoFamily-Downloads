@@ -215,12 +215,4 @@ def update(app, description, release_date, kind, itchio_url=''):
 
 
 if __name__ == "__main__":
-    import os
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--app", required=True)
-    parser.add_argument("--kind", choices=["conserver", "estimee", "prevue"], default="conserver")
-    args = parser.parse_args()
-    try:
-        update(args.app, os.environ.get("FICHE_DESCRIPTION", ""), os.environ.get("FICHE_DATE", ""), args.kind, os.environ.get("FICHE_ITCHIO", ""))
-    except (ValueError, TypeError) as error:
-        raise SystemExit(str(error))
+    raise SystemExit("Fiches publiques en lecture seule. Gérer les applications dans le Builder privé.")

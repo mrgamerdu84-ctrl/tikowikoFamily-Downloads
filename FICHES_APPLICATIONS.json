@@ -1,82 +1,12 @@
 {
-  "batterie-super-intelligente": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
   "beta-retro-city-gang": {
     "description": "j'ai repoussé à 2028 car trop de projets en cours",
     "publication_verrouillee": true,
     "sortie": "2028",
     "type_date": "estimee"
   },
-  "block-riot": {
-    "description": "Projet de jeu Block Riot ; détails de gameplay à confirmer.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "bloqs": {
-    "description": "Jeu de construction et d’aventure avec création de bâtiments et progression.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "cantilune": {
-    "description": "Projet de jeu dans l’univers de Cantilune ; détails de gameplay à confirmer.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "chicken-coop-charm": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "clandestin-arcade-manager": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "divertissement-zen-": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "game-booster4k": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "gang-de-serpent": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "gleam-mine-adventure": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "grimoix-petit-dragon": {
-    "description": "Projet de jeu dans un univers fantastique de petit dragon.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
   "histoire-pour-enfants": {
     "description": "Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "ilopolis": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "jackpot-sucr-casino": {
-    "description": "Jeu sur le thème du casino et des récompenses virtuelles.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "jordan-entreprise-demolition-city": {
-    "description": "Simulation d’entreprise de démolition en ville.",
     "sortie": null,
     "type_date": "indeterminee"
   },
@@ -87,12 +17,7 @@
   },
   "la-course-des-amis-de-tikowiko": {
     "description": "Courses d’animaux et fête foraine : à jouer sur itch.io.",
-    "sortie": null,
-    "type_date": "indeterminee",
-    "itchio_url": "https://tikowikofamlly.itch.io/la-fte-foraine-de-tikowikofamily"
-  },
-  "la-ferme-aux-poules": {
-    "description": "Jeu de simulation de ferme et d’élevage de poules.",
+    "itchio_url": "https://tikowikofamlly.itch.io/la-fte-foraine-de-tikowikofamily",
     "sortie": null,
     "type_date": "indeterminee"
   },
@@ -108,15 +33,15 @@
   },
   "le-village-des-petits-citronniers": {
     "description": "Construis et fais grandir un village de fruits. Jeu évolutif disponible sur itch.io.",
+    "itchio_url": "https://tikowikofamlly.itch.io/le-village-des-petits-citronniers",
     "sortie": null,
-    "type_date": "indeterminee",
-    "itchio_url": "https://tikowikofamlly.itch.io/le-village-des-petits-citronniers"
+    "type_date": "indeterminee"
   },
   "mon-cinema-tikowiko": {
     "description": "Un jeu de gestion de cinéma en préparation. Sortie prévue ultérieurement.",
+    "publication_verrouillee": true,
     "sortie": null,
-    "type_date": "indeterminee",
-    "publication_verrouillee": true
+    "type_date": "indeterminee"
   },
   "my-taxi-world-les-rue-sont-nous-bc60a008": {
     "description": "Ancien projet du catalogue ; description à compléter.",
@@ -189,68 +114,8 @@
     "sortie": null,
     "type_date": "indeterminee"
   },
-  "tikowiko-aviator": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowiko-security": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowiko-taxi-": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikocity": {
-    "description": "Projet de jeu dans un univers urbain.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
   "tikowikocitybulder": {
     "description": "Jeu de construction et d’aménagement urbain.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikoconvertie": {
-    "description": "Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikocosystme": {
-    "description": "Projet de jeu Ecosylune ; détails de gameplay à confirmer.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikodelivery": {
-    "description": "Jeu de livraison et de déplacements.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikofamilygames": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikointelligent-": {
-    "description": "Ancien projet du catalogue ; description à compléter.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikomusic": {
-    "description": "Lecteur musical Android, première édition.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikomusicv2": {
-    "description": "Deuxième édition du lecteur musical Android.",
-    "sortie": null,
-    "type_date": "indeterminee"
-  },
-  "tikowikomusicv3": {
-    "description": "Lecteur musical personnalisable avec platines animées et fonctions d’écoute.",
     "sortie": null,
     "type_date": "indeterminee"
   }

@@ -7,7 +7,8 @@ from datetime import datetime, timezone
 from catalog_metadata import load_metadata, fields, markdown_text, release_locked, validate_date, valid_itchio_url
 from catalog_registry import canonical_key, load_registry, add_record, archived_keys, write_registry
 
-METADATA_ONLY = os.environ.get("CATALOG_METADATA_ONLY") == "1"
+PUBLIC_ONLY = True
+METADATA_ONLY = True  # Le dépôt public ne modifie jamais la visibilité des Releases.
 APP_METADATA = load_metadata()
 
 OWNER = "mrgamerdu84-ctrl"
@@ -28,46 +29,8 @@ STORE_APPS = {
     },
 }
 
-# Référentiel initial ; les statuts manuels et les Releases ajoutent les nouveaux jeux.
-KNOWN_APPS = {
-    "batterie-super-intelligente": "Batterie Super Intelligente",
-    "chicken-coop-charm": "Chicken Coop Charm",
-    "clandestin-arcade-manager": "Clandestin Arcade Manager",
-    "divertissement-zen-": "Divertissement Zen +",
-    "Game-Booster4K": "Game Booster 4K",
-    "gang-de-serpent": "Gang de Serpent",
-    "gleam-mine-adventure": "Gleam Mine Adventure",
-    "Grimoix-petit-dragon": "Grimoix Petit Dragon",
-    "histoire-pour-enfants": "Histoire pour Enfants",
-    "ilopolis": "Îlopolis",
-    "jackpot-sucr-casino": "Jackpot Sucré Casino",
-    "l-attaque-des-dieux": "L'Attaque des Dieux",
-    "la-jungle-de-l-arcade": "La Jungle de l'Arcade",
-    "my-taxi-world-les-rue-sont-nous-bc60a008": "My Taxi World",
-    "N-on-Jetons-": "N-on Jetons",
-    "planete-sharky-game": "Planète Sharky",
-    "ProxYvpn": "ProxyVpn",
-    "SmoothinCreams": "SmoothinCreams",
-    "snack-attack-": "Snack Attack",
-    "super-winner-de-la-fortune": "Super Winner de la Fortune",
-    "tapas-fiesta": "Tapas Fiesta",
-    "tikowiko-agenda-budg-taire": "Tikowiko Agenda Budgétaire",
-    "tikoWiko-Anti-virus-": "TikoWiko Anti-virus",
-    "TikoWiko-Aviator": "TikoWiko Aviator",
-    "tikowiko-security": "Tikowiko Security",
-    "tikowikocity": "Tikowiko City",
-    "tikowikocosystme": "Ecosylune",
-    "tikowikointelligent-": "Tikowiko Intelligent",
-    "tikoWiko-taxi-": "tikoWikoTaxi",
-    "TikowikoMusic": "Tikowiko Music",
-    "TikowikoMusicV2": "Tikowiko Music V2",
-    "TikowikoMusicV3": "Tikowiko Music V3",
-    "la-petite-boulangerie": "La Petite Boulangerie",
-    "pousseville": "Pousseville",
-    "tikowikodelivery": "Tikowiko Delivery",
-    "tiko-express": "Tiko Express",
-    "tikowikocitybulder": "Tikowiko City Builder",
-}
+# Aucun jeu n’est découvert depuis les Releases ou un dépôt privé.
+KNOWN_APPS = {}
 
 def safe_tag(name):
     return re.sub(r"[^a-z0-9._-]", "-", name.lower()) + "-latest"
@@ -187,9 +150,7 @@ MANUAL_STATUS_META = {
     "red": ("🔴", "Pas disponible", "Application déclarée indisponible par le créateur.", "red"),
 }
 
-MANUAL_STATUS_ALIASES = {
-    "tikowikocitybulder": "tikowikocity",
-}
+MANUAL_STATUS_ALIASES = {}
 
 def manual_status_for(repo_name, display_name):
     keys = [canonical_key(repo_name), canonical_key(display_name)]
@@ -325,24 +286,9 @@ def release_repo_guess(release):
     return match.group(1) if match else ""
 
 # L'inventaire durable réunit projets anciens, nouveaux, fiches, statuts et Releases.
-apps = load_registry()
-for repo_name, display_name in KNOWN_APPS.items():
-    add_record(apps, repo_name, display_name)
-for repo_name in MANUAL_STATUSES:
-    add_record(apps, repo_name)
-for repo_name in APP_METADATA:
-    add_record(apps, repo_name)
-for release in releases:
-    repo_name = release_repo_guess(release)
-    if not repo_name or not any(a.get("name", "").lower().endswith(".apk") for a in release.get("assets", [])):
-        continue
-    title = (release.get("name") or "").replace(" — Android", "").strip()
-    title = re.sub(r"\s+v\d+\s*(?:\(dernière\))?$", "", title, flags=re.IGNORECASE).strip()
-    add_record(apps, repo_name, title or None)
-for repo_name in archived_keys(apps):
-    add_record(apps, repo_name)
-archived = archived_keys(apps)
-write_registry(apps)
+apps = {k:v for k,v in load_registry().items() if MANUAL_STATUSES.get(k) != "brown"}
+# Les Releases, métadonnées et archives ne peuvent jamais ajouter de nouvelle fiche.
+archived = archived_keys(apps) & set(apps)
 
 # Conserver toutes les versions historiques, afficher seulement la -latest
 # la plus récente de chaque jeu canonique.
@@ -380,6 +326,8 @@ for repo_name, display_name in apps.items():
     # Seul le rose autorise une APK GitHub publique ; le vert renvoie au Store.
     # Les anciens statuts internes restent lisibles mais n’autorisent rien.
     sync_app_release_visibility(repo_name, locked or color_key != "pink")
+    if color_key == "brown":
+        continue
     if color_key == "abandoned":
         color_icon, progress_label = "🔴", "Abandonné"
     elif color_key not in ("black", "brown", "pink", "green", "itch"):
@@ -606,9 +554,9 @@ catalog = [
     '>',
     '> 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.',
     '',
-    f"**{len(rows)} projets référencés · {counts['green']} Google Play · {counts['pink']} GitHub · {counts['itch']} itch.io · {counts['black']} sorties à venir · {counts['blue']} non publiés / développement · {counts['brown']} personnels · {counts['abandoned']} abandonnés · {download_total} téléchargements APK**",
+    f"**{len(rows)} projets référencés · {counts['green']} Google Play · {counts['pink']} GitHub · {counts['itch']} itch.io · {counts['black']} sorties à venir · {counts['blue']} non publiés / développement · {counts['abandoned']} abandonnés · {download_total} téléchargements APK**",
     '',
-    "> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟠 itch.io · 🟤 Usage personnel · 🔴 Abandonné.",
+    "> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟠 itch.io · 🔴 Abandonné.",
     '',
     '> GitHub, Google Play et itch.io sont les statuts de disponibilité publique. Les anciens projets indisponibles restent non publiés, sans être déclarés abandonnés automatiquement.',
     '',
@@ -636,7 +584,7 @@ catalog = [
     '',
     "## 🟤 Applications personnelles",
     '',
-    *([f"- **{row['name']}** — {row['progress']} · {row['download']}" for row in rows if row["display_group"] == "brown"] or ["_Aucun projet dans cette catégorie._"]),
+    "_Les applications personnelles ne font pas partie de cette projection publique._",
     '',
     "## 🔴 Projets abandonnés",
     '',
@@ -649,7 +597,6 @@ catalog = [
     "- 🩷 **Disponible sur GitHub** : APK publique uniquement si une Release existe et si le verrou de sortie est levé.",
     "- 🟢 **Disponible sur Google Play** : lien Store renseigné ; APK GitHub privée. La disponibilité externe dépend de Google Play.",
     "- 🟠 **Disponible sur itch.io** : lien direct vers le jeu public, sans APK publique GitHub.",
-    "- 🟤 **Usage personnel** : aucune diffusion publique prévue.",
     "- 🔴 **Abandonné** : développement arrêté sur décision du créateur ; hors calendrier, APK privée, historique conservé.",
     '',
     '## 📱 Catalogue complet',
@@ -687,16 +634,7 @@ catalog += [
     '',
     '## 🔄 Mises à jour automatiques',
     '',
-    'Quand le Builder publie un nouvel APK, sa Release publique met automatiquement ce catalogue à jour.',
-    'Le Builder détecte régulièrement les projets anciens et nouveaux, même sans APK. Aucun projet détecté ne disparaît automatiquement du catalogue. Les identifiants sous les noms servent aussi au champ applications_libres.',
-    '',
-    'Pour réactiver un projet en sommeil ou abandonné, choisir volontairement un autre statut dans **Actions → Changer le statut de plusieurs applications**. Aucune APK supprimée n’est recréée.',
-    '',
-    'Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Pour retirer une prévision, écrire `annuler` dans le champ date et laisser la description vide. Les jeux sans sortie prévue restent inchangés ; les APK des sorties annulées restent privées. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.',
-    '',
-    'Pour itch.io, renseigner le lien public dans la fiche puis choisir le statut orange. Une sortie annoncée ou personnelle ne montre pas de lien itch.io.',
-    '',
-    'Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.',
+    'Le catalogue public est synchronisé depuis la gestion privée du créateur. Les fiches personnelles ne sont pas publiées.',
     '',
     '---',
     '',
