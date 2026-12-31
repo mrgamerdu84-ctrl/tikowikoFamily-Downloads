@@ -4,8 +4,5 @@
 # Pour réveiller un projet, choisir explicitement une autre couleur via Actions.
 # Rouge et Automatique ne réveillent jamais une archive.
 
-gang-de-serpent
-Game-Booster4K
-gleam-mine-adventure
 my-taxi-world-les-rue-sont-nous-bc60a008
 N-on-Jetons-

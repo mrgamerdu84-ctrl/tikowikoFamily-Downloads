@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 26 non publiés / développement · 20 personnels · 0 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 19 non publiés / développement · 27 personnels · 0 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -50,20 +50,13 @@ _Aucun projet dans cette catégorie._
 - **Tikowiko Music** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Music V2** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko Music V3** — Non publié · statut à préciser · 🔒 APK indisponible
-- **jordan-entreprise-demolition-city** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Histoire pour Enfants** — Non publié · statut à préciser · 🔒 APK indisponible
 - **pole-nord-magique** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Jackpot Sucré Casino** — Non publié · statut à préciser · 🔒 APK indisponible
 - **La Petite Boulangerie** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Pousseville** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tiko Express** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Game Booster 4K** — Non publié · en sommeil · 🔒 APK indisponible
-- **Gang de Serpent** — Non publié · en sommeil · 🔒 APK indisponible
-- **Gleam Mine Adventure** — Non publié · en sommeil · 🔒 APK indisponible
-- **Grimoix Petit Dragon** — Non publié · statut à préciser · 🔒 APK indisponible
 - **L'Attaque des Dieux** — Non publié · statut à préciser · 🔒 APK indisponible
-- **La Ferme aux Poules** — En réflexion · 🔒 Indisponible · projet en réflexion
 - **My Taxi World** — Non publié · en sommeil · 🔒 APK indisponible
 - **N-on Jetons** — Non publié · en sommeil · 🔒 APK indisponible
 - **Planète Sharky** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -78,15 +71,22 @@ _Aucun projet dans cette catégorie._
 
 - **Tikowikoconvertie** — Usage personnel · 🟤 Réservée au créateur
 - **block-riot** — Usage personnel · 🟤 Réservée au créateur
+- **jordan-entreprise-demolition-city** — Usage personnel · 🟤 Réservée au créateur
 - **Bloqs Builder** — Usage personnel · 🟤 Réservée au créateur
 - **ProxyVpn** — Usage personnel · 🟤 Réservée au créateur
 - **cantilune** — Usage personnel · 🟤 Réservée au créateur
 - **Ecosylune** — Usage personnel · 🟤 Réservée au créateur
+- **Jackpot Sucré Casino** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Delivery** — Usage personnel · 🟤 Réservée au créateur
 - **Batterie Super Intelligente** — Usage personnel · 🟤 Réservée au créateur
 - **Chicken Coop Charm** — Usage personnel · 🟤 Réservée au créateur
 - **Clandestin Arcade Manager** — Usage personnel · 🟤 Réservée au créateur
 - **Divertissement Zen +** — Usage personnel · 🟤 Réservée au créateur
+- **Game Booster 4K** — Usage personnel · 🟤 Réservée au créateur
+- **Gang de Serpent** — Usage personnel · 🟤 Réservée au créateur
+- **Gleam Mine Adventure** — Usage personnel · 🟤 Réservée au créateur
+- **Grimoix Petit Dragon** — Usage personnel · 🟤 Réservée au créateur
+- **La Ferme aux Poules** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowiko Agenda Budgétaire** — Usage personnel · 🟤 Réservée au créateur
 - **TikoWiko Anti-virus** — Usage personnel · 🟤 Réservée au créateur
 - **TikoWiko Aviator** — Usage personnel · 🟤 Réservée au créateur
@@ -122,20 +122,13 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🔵 Non publié · statut à préciser | Lecteur musical Android, première édition. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🔵 Non publié · statut à préciser | Deuxième édition du lecteur musical Android. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🔵 Non publié · statut à préciser | Simulation d’entreprise de démolition en ville. | À déterminer | Nouvelle APK en attente de validation du créateur. | 27/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔵 Non publié · statut à préciser | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **pole-nord-magique**<br><code>pole-nord-magique</code> | 🔵 Non publié · statut à préciser | Projet ludique dans l’univers magique du pôle Nord. | À déterminer | Nouvelle APK en attente de validation du créateur. | 25/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Jackpot Sucré Casino**<br><code>jackpot-sucr-casino</code> | 🔵 Non publié · statut à préciser | Jeu sur le thème du casino et des récompenses virtuelles. | À déterminer | Application déclarée indisponible par le créateur. | 15/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **La Petite Boulangerie**<br><code>la-petite-boulangerie</code> | 🔵 Non publié · statut à préciser | Jeu autour de l’univers de la boulangerie. | À déterminer | Application déclarée indisponible par le créateur. | 13/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Pousseville**<br><code>pousseville</code> | 🔵 Non publié · statut à préciser | Projet de jeu de développement et d’aménagement d’une ville. | À déterminer | Application déclarée indisponible par le créateur. | 08/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tiko Express**<br><code>tiko-express</code> | 🔵 Non publié · statut à préciser | Simulation de transport et de livraison. | À déterminer | Application déclarée indisponible par le créateur. | 30/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Game Booster 4K**<br><code>game-booster4k</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Gang de Serpent**<br><code>gang-de-serpent</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Gleam Mine Adventure**<br><code>gleam-mine-adventure</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Grimoix Petit Dragon**<br><code>grimoix-petit-dragon</code> | 🔵 Non publié · statut à préciser | Projet de jeu dans un univers fantastique de petit dragon. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🔵 En réflexion | Jeu de simulation de ferme et d’élevage de poules. | À déterminer | Projet en suspens : décision en cours sur la poursuite ou non du développement. | — | — | 0 | 🔒 Indisponible · projet en réflexion | 🤔 Projet en suspens |
 | 🎮 **My Taxi World**<br><code>my-taxi-world-les-rue-sont-nous-bc60a008</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **N-on Jetons**<br><code>n-on-jetons-</code> | 🔵 Non publié · en sommeil | Ancien projet du catalogue ; description à compléter. | À déterminer | Ancien projet en sommeil. Seul le créateur peut décider de le réactiver. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Planète Sharky**<br><code>planete-sharky-game</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’aventure et de simulation. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -147,15 +140,22 @@ _Aucun projet dans cette catégorie._
 | 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **block-riot**<br><code>block-riot</code> | 🟤 Usage personnel | Projet de jeu Block Riot ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 29/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🟤 Usage personnel | Simulation d’entreprise de démolition en ville. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 27/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Bloqs Builder**<br><code>bloqs</code> | 🟤 Usage personnel | Jeu de construction et d’aventure avec création de bâtiments et progression. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 25/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **ProxyVpn**<br><code>proxyvpn</code> | 🟤 Usage personnel | Application Android de filtrage DNS local utilisant une connexion VPN. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 19/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **cantilune**<br><code>cantilune</code> | 🟤 Usage personnel | Projet de jeu dans l’univers de Cantilune ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 18/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Ecosylune**<br><code>tikowikocosystme</code> | 🟤 Usage personnel | Projet de jeu Ecosylune ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Jackpot Sucré Casino**<br><code>jackpot-sucr-casino</code> | 🟤 Usage personnel | Jeu sur le thème du casino et des récompenses virtuelles. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Delivery**<br><code>tikowikodelivery</code> | 🟤 Usage personnel | Jeu de livraison et de déplacements. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 07/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Batterie Super Intelligente**<br><code>batterie-super-intelligente</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Chicken Coop Charm**<br><code>chicken-coop-charm</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Clandestin Arcade Manager**<br><code>clandestin-arcade-manager</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Divertissement Zen +**<br><code>divertissement-zen-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Game Booster 4K**<br><code>game-booster4k</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Gang de Serpent**<br><code>gang-de-serpent</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Gleam Mine Adventure**<br><code>gleam-mine-adventure</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Grimoix Petit Dragon**<br><code>grimoix-petit-dragon</code> | 🟤 Usage personnel | Projet de jeu dans un univers fantastique de petit dragon. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **La Ferme aux Poules**<br><code>la-ferme-aux-poules</code> | 🟤 Usage personnel | Jeu de simulation de ferme et d’élevage de poules. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowiko Agenda Budgétaire**<br><code>tikowiko-agenda-budg-taire</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **TikoWiko Anti-virus**<br><code>tikowiko-anti-virus-</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **TikoWiko Aviator**<br><code>tikowiko-aviator</code> | 🟤 Usage personnel | Ancien projet du catalogue ; description à compléter. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | — | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
