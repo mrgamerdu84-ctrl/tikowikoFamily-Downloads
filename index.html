@@ -1,0 +1,67 @@
+---
+layout: null
+permalink: /
+---
+{% capture catalogue %}{% include_relative README.md %}{% endcapture %}
+{% assign marque_play = '## 🟢 Disponibles sur Google Play' %}
+{% assign marque_github = '## 🩷 Disponibles sur GitHub' %}
+{% assign marque_annonces = '## ⚫ Calendrier des sorties prévues ou estimées' %}
+{% assign marque_fin = '## 🔵 Développement / non publiés' %}
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez les jeux et applications Android de tikowikoFamily, les téléchargements disponibles et les prochaines sorties.">
+  <meta name="theme-color" content="#181411">
+  <title>tikowikoFamily · Jeux &amp; applications Android</title>
+  <style>
+    :root{color-scheme:dark;--bg:#181411;--panel:#241f1b;--panel2:#2c2520;--ink:#faf3e8;--muted:#c9bdb0;--gold:#ffcc77;--line:#4c3b2b;--green:#73e3a1;--pink:#ffaccb;--shadow:0 12px 30px rgba(0,0,0,.2)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:radial-gradient(ellipse at 50% 0,#3d2c19,var(--bg) 55%);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;overflow-wrap:break-word}
+    a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}img{max-width:100%;height:auto}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+    header{padding:22px 0 0}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em;color:var(--gold);font-size:1.25rem}.brand img{width:44px;height:44px;object-fit:contain;border-radius:12px}
+    nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}nav a{padding:10px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:#211b16;color:var(--ink);font-weight:650}nav a:hover{border-color:var(--gold)}
+    .hero{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}.hero img{display:block;width:100%;background:#272018}.hero-copy{padding:clamp(20px,4vw,36px)}h1{font-size:clamp(1.7rem,5vw,3rem);margin:0 0 8px;line-height:1.12;letter-spacing:-.03em}.hero p{margin:0;color:var(--muted);max-width:650px}
+    main{padding-block:26px 52px}section{margin-top:30px}h2{font-size:clamp(1.55rem,4vw,2rem);line-height:1.2;margin:0 0 17px;letter-spacing:-.025em}h3{margin:0 0 12px;font-size:1.1rem}.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .group{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);min-width:0}.status{display:inline-flex;align-items:center;gap:9px;border-radius:99px;background:#1a1714;padding:7px 12px;font-weight:750;margin:0 0 13px;font-size:.95rem}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}.play .dot{background:var(--green)}.play .status{color:var(--green)}.github .dot{background:var(--pink)}.github .status{color:var(--pink)}.soon .dot{background:#050505;border:1px solid #d5ccc1}.soon .status{color:#e8ddd0}
+    .listing ul{padding:0;margin:0;list-style:none;display:grid;gap:12px}.listing li{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.55;color:var(--muted)}.listing li strong{font-size:1.1rem;font-weight:800;color:var(--ink);display:block;margin-bottom:4px}.listing p{margin:0;color:var(--muted)}.listing a{display:inline-flex;margin-top:12px;min-height:44px;align-items:center;padding:10px 15px;border-radius:10px;background:var(--gold);color:#281909;text-decoration:none;font-weight:800}.play .listing a{background:var(--green);color:#112b1a}.github .listing a{background:var(--pink);color:#3a1424}
+    .soon{margin-top:0}.soon h3{margin:18px 0 10px;color:var(--gold);font-size:1.3rem}.soon blockquote{margin:0 0 15px;padding:0;color:var(--muted);font-size:.92rem}.about{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;align-items:start}.about img{border-radius:16px;width:90px}.about p{margin:0 0 12px;color:var(--muted)}.about p:last-child{margin-bottom:0}.contact{color:var(--gold);font-weight:650}
+    footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:.88rem;text-align:center}.fallback{padding:18px;border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+    @media(max-width:680px){.wrap{padding-inline:15px}.groups{grid-template-columns:1fr}.group{padding:16px}.about{grid-template-columns:64px minmax(0,1fr);gap:14px}.about img{width:64px}.hero{border-radius:18px}.hero-copy{padding:20px}.listing a{display:flex;width:100%;justify-content:center}nav a{font-size:.9rem;padding:9px 12px}main{padding-top:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand"><img src="{{ '/branding/icone-presentation.jpg' | relative_url }}" alt="">tikowikoFamily</div>
+    <nav aria-label="Navigation du site"><a href="#disponibles">Jeux disponibles</a><a href="#annonces">Sorties annoncées</a><a href="#a-propos">À propos</a></nav>
+    <div class="hero"><img src="{{ '/branding/banniere-catalogue.jpg' | relative_url }}" alt="Bannière officielle tikowikoFamily"><div class="hero-copy"><h1>Jeux &amp; applications Android</h1><p>Découvrez les jeux disponibles et les prochaines sorties de tikowikoFamily.</p></div></div>
+  </header>
+  <main class="wrap">
+  {% if catalogue contains marque_play and catalogue contains marque_github and catalogue contains marque_annonces and catalogue contains marque_fin %}
+    {% assign play = catalogue | split: marque_play | last | split: marque_github | first %}
+    {% assign github = catalogue | split: marque_github | last | split: marque_annonces | first %}
+    {% assign annonces = catalogue | split: marque_annonces | last | split: marque_fin | first | remove: ' Aucune publication automatique.' %}
+    <section id="disponibles" aria-labelledby="titre-disponibles">
+      <h2 id="titre-disponibles">Jeux disponibles</h2>
+      <div class="groups">
+        <article class="group play"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur Google Play</h3><div class="listing">{{ play | markdownify }}</div></article>
+        <article class="group github"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur GitHub</h3><div class="listing">{{ github | markdownify }}</div></article>
+      </div>
+    </section>
+    <section id="annonces" aria-labelledby="titre-annonces"><h2 id="titre-annonces">Sorties annoncées</h2><article class="group soon"><h3 class="status"><span class="dot" aria-hidden="true"></span> Sortie à venir</h3><div class="listing">{{ annonces | markdownify }}</div></article></section>
+  {% else %}
+    <section id="disponibles"><h2>Jeux disponibles</h2><p class="fallback">Le catalogue est momentanément indisponible. Réessayez un peu plus tard.</p></section>
+    <section id="annonces"><h2>Sorties annoncées</h2><p class="fallback">Les prochaines sorties seront affichées ici.</p></section>
+  {% endif %}
+    <section id="a-propos" aria-labelledby="titre-apropos"><h2 id="titre-apropos">À propos du développeur</h2>
+      <article class="group about"><img src="{{ '/branding/icone-presentation.jpg' | relative_url }}" alt="Mascotte tikowikoFamily"><div>
+        <h3>Un projet indépendant, porté par la passion</h3>
+        <p>tikowikoFamily est un projet indépendant français de création de jeux et d’applications Android. Je suis actuellement le seul créateur à gérer les idées, les univers, les fonctionnalités, les essais et le suivi des projets.</p>
+        <p>Je débute en programmation et je m’appuie sur des outils d’assistance à la création pour donner vie à mes idées. Je recherche des développeurs francophones sérieux, motivés et respectueux pour m’aider à améliorer mes réalisations.</p>
+        <p>Contact : <a class="contact" href="mailto:mrgamerdu84@gmail.com">mrgamerdu84@gmail.com</a></p>
+      </div></article>
+    </section>
+  </main>
+  <footer><div class="wrap">Copyright © 2026 tikowikoFamily</div></footer>
+</body>
+</html>
