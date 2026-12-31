@@ -5,15 +5,10 @@
 # Changer volontairement le statut depuis Actions.
 #
 
-TikowikoMusic|red
-TikowikoMusicV2|red
 histoire-pour-enfants|red
 tikowikocitybulder|red
 tapas-fiesta|red
 l-attaque-des-dieux|red
-TikowikoMusicV3|red
-tikowikointelligent-|brown
-tikowikoconvertie|brown
 la-jungle-de-l-arcade|green
 beta-retro-city-gang|black
 retro-city-gang|black
@@ -52,3 +47,8 @@ super-winner-de-la-fortune|abandoned
 tiko-express|abandoned
 tikowiko-agenda-budg-taire|abandoned
 tikowiko-anti-virus-|abandoned
+tikowikomusicv3|brown
+tikowikomusicv2|brown
+tikowikomusic|brown
+tikowikoconvertie|brown
+tikowikointelligent-|brown

@@ -21,7 +21,7 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 9 non publiés / développement · 24 personnels · 13 abandonnés · 1 téléchargements APK**
+**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 6 non publiés / développement · 27 personnels · 13 abandonnés · 1 téléchargements APK**
 
 > **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
 
@@ -47,9 +47,6 @@ _Aucun projet dans cette catégorie._
 
 ## 🔵 Développement / non publiés
 
-- **Tikowiko Music** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Music V2** — Non publié · statut à préciser · 🔒 APK indisponible
-- **Tikowiko Music V3** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Histoire pour Enfants** — Non publié · statut à préciser · 🔒 APK indisponible
 - **Tikowiko City Builder** — Non publié · statut à préciser · 🔒 APK indisponible
 - **L'Attaque des Dieux** — Non publié · statut à préciser · 🔒 APK indisponible
@@ -59,6 +56,9 @@ _Aucun projet dans cette catégorie._
 
 ## 🟤 Applications personnelles
 
+- **Tikowiko Music** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko Music V2** — Usage personnel · 🟤 Réservée au créateur
+- **Tikowiko Music V3** — Usage personnel · 🟤 Réservée au créateur
 - **Tikowikoconvertie** — Usage personnel · 🟤 Réservée au créateur
 - **block-riot** — Usage personnel · 🟤 Réservée au créateur
 - **jordan-entreprise-demolition-city** — Usage personnel · 🟤 Réservée au créateur
@@ -118,15 +118,15 @@ _Aucun projet dans cette catégorie._
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 19 jour(s). | 11/12/2026 | 43.0 Mo | 1 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | j'ai repoussé à 2028 car trop de projets en cours | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
-| 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🔵 Non publié · statut à préciser | Lecteur musical Android, première édition. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🔵 Non publié · statut à préciser | Deuxième édition du lecteur musical Android. | À déterminer | Application déclarée indisponible par le créateur. | 30/12/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
-| 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🔵 Non publié · statut à préciser | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | À déterminer | Application déclarée indisponible par le créateur. | 25/11/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔵 Non publié · statut à préciser | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tapas Fiesta**<br><code>tapas-fiesta</code> | 🔵 Non publié · statut à préciser | Projet ludique autour de la cuisine et des tapas. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko 3D**<br><code>tikowiko-3d</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowikoai**<br><code>tikowikoai</code> | 🔵 Non publié · statut à préciser | Description à compléter | À déterminer | Aucune APK publique disponible dans Download. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
+| 🎮 **Tikowiko Music**<br><code>tikowikomusic</code> | 🟤 Usage personnel | Lecteur musical Android, première édition. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 30/12/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko Music V2**<br><code>tikowikomusicv2</code> | 🟤 Usage personnel | Deuxième édition du lecteur musical Android. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 30/12/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
+| 🎮 **Tikowiko Music V3**<br><code>tikowikomusicv3</code> | 🟤 Usage personnel | Lecteur musical personnalisable avec platines animées et fonctions d’écoute. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 25/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **Tikowikoconvertie**<br><code>tikowikoconvertie</code> | 🟤 Usage personnel | Outil de création et de conversion de jeux : analyse de projets, aperçu et préparation d’exports. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 15/11/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **block-riot**<br><code>block-riot</code> | 🟤 Usage personnel | Projet de jeu Block Riot ; détails de gameplay à confirmer. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 29/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
 | 🎮 **jordan-entreprise-demolition-city**<br><code>jordan-entreprise-demolition-city</code> | 🟤 Usage personnel | Simulation d’entreprise de démolition en ville. | Aucune sortie publique prévue | Application réservée au créateur ; aucune diffusion publique prévue. | 27/10/2026 | — | 0 | 🟤 Réservée au créateur | 🔒 APK privée · aucun accès public |
