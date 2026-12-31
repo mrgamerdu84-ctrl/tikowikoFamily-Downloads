@@ -85,6 +85,12 @@
     "sortie": null,
     "type_date": "indeterminee"
   },
+  "la-course-des-amis-de-tikowiko": {
+    "description": "Courses d’animaux et fête foraine : à jouer sur itch.io.",
+    "sortie": null,
+    "type_date": "indeterminee",
+    "itchio_url": "https://tikowikofamlly.itch.io/la-fte-foraine-de-tikowikofamily"
+  },
   "la-ferme-aux-poules": {
     "description": "Jeu de simulation de ferme et d’élevage de poules.",
     "sortie": null,
@@ -99,6 +105,18 @@
     "description": "Jeu autour de l’univers de la boulangerie.",
     "sortie": null,
     "type_date": "indeterminee"
+  },
+  "le-village-des-petits-citronniers": {
+    "description": "Construis et fais grandir un village de fruits. Jeu évolutif disponible sur itch.io.",
+    "sortie": null,
+    "type_date": "indeterminee",
+    "itchio_url": "https://tikowikofamlly.itch.io/le-village-des-petits-citronniers"
+  },
+  "mon-cinema-tikowiko": {
+    "description": "Un jeu de gestion de cinéma en préparation. Sortie prévue ultérieurement.",
+    "sortie": null,
+    "type_date": "indeterminee",
+    "publication_verrouillee": true
   },
   "my-taxi-world-les-rue-sont-nous-bc60a008": {
     "description": "Ancien projet du catalogue ; description à compléter.",

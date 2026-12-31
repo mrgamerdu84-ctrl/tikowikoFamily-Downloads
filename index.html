@@ -2,14 +2,6 @@
 layout: null
 permalink: /
 ---
-{% capture catalogue %}{% include_relative README.md %}{% endcapture %}
-{% assign marque_play = '## 🟢 Disponibles sur Google Play' %}
-{% assign marque_github = '## 🩷 Disponibles sur GitHub' %}
-{% assign marque_annonces = '## ⚫ Calendrier des sorties prévues ou estimées' %}
-{% assign marque_dev = '## 🔵 Développement / non publiés' %}
-{% assign marque_fin = '## 🟤 Applications personnelles' %}
-{% assign marque_abandon = '## 🔴 Projets abandonnés' %}
-{% assign marque_statuts = '## Les six statuts' %}
 <!doctype html>
 <html lang="fr">
 <head>
@@ -19,17 +11,18 @@ permalink: /
   <meta name="theme-color" content="#181411">
   <title>tikowikoFamily · Jeux &amp; applications Android</title>
   <style>
-    :root{color-scheme:dark;--bg:#181411;--panel:#241f1b;--panel2:#2c2520;--ink:#faf3e8;--muted:#c9bdb0;--gold:#ffcc77;--line:#4c3b2b;--green:#73e3a1;--pink:#ffaccb;--blue:#85c1ff;--red:#ff9292;--shadow:0 12px 30px rgba(0,0,0,.2)}
+    :root{color-scheme:dark;--bg:#181411;--panel:#241f1b;--panel2:#2c2520;--ink:#faf3e8;--muted:#c9bdb0;--gold:#ffcc77;--line:#4c3b2b;--green:#73e3a1;--pink:#ffaccb;--blue:#85c1ff;--red:#ff9292;--orange:#ffaf62;--shadow:0 12px 30px rgba(0,0,0,.2)}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:radial-gradient(ellipse at 50% 0,#3d2c19,var(--bg) 55%);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;overflow-wrap:break-word}
     a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}img{max-width:100%;height:auto}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
     header{padding:22px 0 0}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em;color:var(--gold);font-size:1.25rem}.brand img{width:44px;height:44px;object-fit:contain;border-radius:12px}
     nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}nav a{padding:10px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:#211b16;color:var(--ink);font-weight:650}nav a:hover{border-color:var(--gold)}
     .hero{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}.hero .banner{aspect-ratio:1536 / 690;overflow:hidden;background:#272018}.hero .banner img{display:block;width:100%;height:auto}.hero img{background:#272018}.hero-copy{padding:clamp(20px,4vw,36px)}h1{font-size:clamp(1.7rem,5vw,3rem);margin:0 0 8px;line-height:1.12;letter-spacing:-.03em}.hero p{margin:0;color:var(--muted);max-width:650px}
     main{padding-block:26px 52px}section{margin-top:30px}h2{font-size:clamp(1.55rem,4vw,2rem);line-height:1.2;margin:0 0 17px;letter-spacing:-.025em}h3{margin:0 0 12px;font-size:1.1rem}.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .group{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);min-width:0}.status{display:inline-flex;align-items:center;gap:9px;border-radius:99px;background:#1a1714;padding:7px 12px;font-weight:750;margin:0 0 13px;font-size:.95rem}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}.play .dot{background:var(--green)}.play .status{color:var(--green)}.github .dot{background:var(--pink)}.github .status{color:var(--pink)}.soon .dot{background:#050505;border:1px solid #d5ccc1}.soon .status{color:#e8ddd0}.dev .dot{background:var(--blue)}.dev .status{color:var(--blue)}.abandoned .dot{background:var(--red)}.abandoned .status{color:var(--red)}.dev .listing ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.notice{margin:12px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:#201b16;border-radius:6px;color:var(--ink)}.listing .notice{margin:12px 0 0;color:var(--ink)}.announcement-notes{margin-top:16px}.announcement-notes h3{margin:0 0 9px}.announcement-notes .notice strong{display:block;color:var(--gold)}
-    .listing ul{padding:0;margin:0;list-style:none;display:grid;gap:12px}.listing li{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.55;color:var(--muted)}.listing li strong{font-size:1.1rem;font-weight:800;color:var(--ink);display:block;margin-bottom:4px}.listing p{margin:0;color:var(--muted)}.listing a{display:inline-flex;margin-top:12px;min-height:44px;align-items:center;padding:10px 15px;border-radius:10px;background:var(--gold);color:#281909;text-decoration:none;font-weight:800}.play .listing a{background:var(--green);color:#112b1a}.github .listing a{background:var(--pink);color:#3a1424}
+    .group{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);min-width:0}.status{display:inline-flex;align-items:center;gap:9px;border-radius:99px;background:#1a1714;padding:7px 12px;font-weight:750;margin:0 0 13px;font-size:.95rem}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}.play .dot{background:var(--green)}.play .status{color:var(--green)}.github .dot{background:var(--pink)}.github .status{color:var(--pink)}.itch .dot{background:var(--orange)}.itch .status{color:var(--orange)}.soon .dot{background:#050505;border:1px solid #d5ccc1}.soon .status{color:#e8ddd0}.dev .dot{background:var(--blue)}.dev .status{color:var(--blue)}.abandoned .dot{background:var(--red)}.abandoned .status{color:var(--red)}.dev .listing ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.notice{margin:12px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:#201b16;border-radius:6px;color:var(--ink)}.listing .notice{margin:12px 0 0;color:var(--ink)}.announcement-notes{margin-top:16px}.announcement-notes h3{margin:0 0 9px}.announcement-notes .notice strong{display:block;color:var(--gold)}
+    .listing ul{padding:0;margin:0;list-style:none;display:grid;gap:12px}.listing li{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.55;color:var(--muted)}.listing li strong{font-size:1.1rem;font-weight:800;color:var(--ink);display:block;margin-bottom:4px}.listing p{margin:0;color:var(--muted)}.listing a{display:inline-flex;margin-top:12px;min-height:44px;align-items:center;padding:10px 15px;border-radius:10px;background:var(--gold);color:#281909;text-decoration:none;font-weight:800}.play .listing a{background:var(--green);color:#112b1a}.github .listing a{background:var(--pink);color:#3a1424}.itch .listing a{background:var(--orange);color:#382009}.itch{grid-column:1/-1} .itch .listing ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
     .soon{margin-top:0}.soon h3{margin:18px 0 10px;color:var(--gold);font-size:1.3rem}.soon blockquote{margin:0 0 15px;padding:0;color:var(--muted);font-size:.92rem}.about{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;align-items:start}.about img{border-radius:16px;width:90px}.about p{margin:0 0 12px;color:var(--muted)}.about p:last-child{margin-bottom:0}.contact{color:var(--gold);font-weight:650}
     footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:.88rem;text-align:center}.fallback{padding:18px;border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+    .catalogue-refresh{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 0;color:var(--muted)}.catalogue-refresh p{margin:0;font-size:.9rem}.catalogue-refresh button{border:1px solid var(--gold);border-radius:999px;background:#211b16;color:var(--gold);font:inherit;font-weight:650;padding:9px 16px;cursor:pointer}.catalogue-refresh button:disabled{opacity:.5;cursor:default}
     @media(max-width:680px){.wrap{padding-inline:15px}.groups{grid-template-columns:1fr}.group{padding:16px}.about{grid-template-columns:64px minmax(0,1fr);gap:14px}.about img{width:64px}.hero{border-radius:18px}.hero-copy{padding:20px}.listing a{display:flex;width:100%;justify-content:center}nav a{font-size:.9rem;padding:9px 12px}main{padding-top:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
@@ -40,51 +33,19 @@ permalink: /
     <div class="hero"><div class="banner"><img src="{{ '/branding/banniere-catalogue.jpg' | relative_url }}" alt="Bannière officielle tikowikoFamily"></div><div class="hero-copy"><h1>Jeux &amp; applications Android</h1><p>Découvrez les jeux disponibles, les prochaines sorties et les projets en développement de tikowikoFamily.</p></div></div>
   </header>
   <main class="wrap">
-  {% if catalogue contains marque_play and catalogue contains marque_github and catalogue contains marque_annonces and catalogue contains marque_dev and catalogue contains marque_fin and catalogue contains marque_abandon and catalogue contains marque_statuts %}
-    {% assign play = catalogue | split: marque_play | last | split: marque_github | first %}
-    {% assign github = catalogue | split: marque_github | last | split: marque_annonces | first %}
-    {% assign annonces = catalogue | split: marque_annonces | last | split: marque_dev | first | remove: ' Aucune publication automatique.' %}
-    {% assign developpement = catalogue | split: marque_dev | last | split: marque_fin | first %}
-    {% assign abandonnes = catalogue | split: marque_abandon | last | split: marque_statuts | first %}
-    {% capture retour_ligne %}
-{% endcapture %}
-    {% assign infos = '' %}
-    {% if catalogue contains '## 📱 Catalogue complet' and catalogue contains '## 📊 Statistiques' %}
-      {% assign infos = catalogue | split: '## 📱 Catalogue complet' | last | split: '## 📊 Statistiques' | first %}
-    {% endif %}
-    {% assign fiches = infos | split: retour_ligne %}
+    <div class="catalogue-refresh"><p id="catalogue-state" role="status" aria-live="polite">Chargement du catalogue actualisé…</p><button id="catalogue-reload" type="button">Actualiser</button></div>
+    <noscript><p class="fallback">Activez JavaScript pour consulter le catalogue actuel. Aucune ancienne liste n'est affichée.</p></noscript>
     <section id="disponibles" aria-labelledby="titre-disponibles">
       <h2 id="titre-disponibles">Jeux disponibles</h2>
       <div class="groups">
-        <article class="group play"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur Google Play</h3><div class="listing">{{ play | markdownify }}</div></article>
-        <article class="group github"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur GitHub</h3><div class="listing">{{ github | markdownify }}</div></article>
+        <article class="group play"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur Google Play</h3><div class="listing"><p>Chargement du catalogue…</p></div></article>
+        <article class="group github"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur GitHub</h3><div class="listing"><p>Chargement du catalogue…</p></div></article>
+        <article class="group itch"><h3 class="status"><span class="dot" aria-hidden="true"></span> Disponible sur itch.io</h3><div class="listing"><p>Chargement du catalogue…</p></div></article>
       </div>
     </section>
-    <section id="annonces" aria-labelledby="titre-annonces"><h2 id="titre-annonces">Sorties annoncées</h2><article class="group soon"><h3 class="status"><span class="dot" aria-hidden="true"></span> Sortie à venir</h3><div class="listing">{{ annonces | markdownify }}</div>
-      {% capture messages_sortie %}
-      {% for fiche in fiches %}
-        {% assign champs = fiche | split: '|' %}
-        {% assign statut = champs[2] | strip %}
-        {% if statut == '⚫ Sortie à venir' %}
-          {% assign titre = champs[1] | split: '**' %}
-          {% assign message = champs[3] | strip %}
-          {% if titre[1] and message != '' and message != 'Description à compléter' %}
-            <p class="notice"><strong>{{ titre[1] | escape }}</strong>{{ message | escape }}</p>
-          {% endif %}
-        {% endif %}
-      {% endfor %}
-      {% endcapture %}
-      {% assign messages_sortie = messages_sortie | strip %}
-      {% if messages_sortie != '' %}<div class="announcement-notes"><h3>Informations sur les sorties</h3>{{ messages_sortie }}</div>{% endif %}
-      </article></section>
-    <section id="developpement" aria-labelledby="titre-dev"><h2 id="titre-dev">En développement / non publiés</h2><article class="group dev"><h3 class="status"><span class="dot" aria-hidden="true"></span> Projets non disponibles au téléchargement</h3><div class="listing">{{ developpement | markdownify }}</div></article></section>
-    <section id="abandonnes" aria-labelledby="titre-abandonnes"><h2 id="titre-abandonnes">Projets abandonnés</h2><article class="group abandoned"><h3 class="status"><span class="dot" aria-hidden="true"></span> Abandonné</h3><div class="listing">{{ abandonnes | markdownify }}</div></article></section>
-  {% else %}
-    <section id="disponibles"><h2>Jeux disponibles</h2><p class="fallback">Le catalogue est momentanément indisponible. Réessayez un peu plus tard.</p></section>
-    <section id="annonces"><h2>Sorties annoncées</h2><p class="fallback">Les prochaines sorties seront affichées ici.</p></section>
-    <section id="developpement"><h2>En développement / non publiés</h2><p class="fallback">Les projets seront affichés ici.</p></section>
-    <section id="abandonnes"><h2>Projets abandonnés</h2><p class="fallback">Les projets seront affichés ici.</p></section>
-  {% endif %}
+    <section id="annonces" aria-labelledby="titre-annonces"><h2 id="titre-annonces">Sorties annoncées</h2><article class="group soon"><h3 class="status"><span class="dot" aria-hidden="true"></span> Sortie à venir</h3><div class="listing"><p>Chargement du catalogue…</p></div></article></section>
+    <section id="developpement" aria-labelledby="titre-dev"><h2 id="titre-dev">En développement / non publiés</h2><article class="group dev"><h3 class="status"><span class="dot" aria-hidden="true"></span> Projets non disponibles au téléchargement</h3><div class="listing"><p>Chargement du catalogue…</p></div></article></section>
+    <section id="abandonnes" aria-labelledby="titre-abandonnes"><h2 id="titre-abandonnes">Projets abandonnés</h2><article class="group abandoned"><h3 class="status"><span class="dot" aria-hidden="true"></span> Abandonné</h3><div class="listing"><p>Chargement du catalogue…</p></div></article></section>
     <section id="a-propos" aria-labelledby="titre-apropos"><h2 id="titre-apropos">À propos du développeur</h2>
       <article class="group about"><img src="{{ '/branding/icone-presentation.jpg' | relative_url }}" alt="Mascotte tikowikoFamily"><div>
         <h3>Un projet indépendant, porté par la passion</h3>
@@ -96,26 +57,25 @@ permalink: /
   </main>
   <footer><div class="wrap">Copyright © 2026 tikowikoFamily</div></footer>
 <script>
-/* Le catalogue public garde les données générées par le système existant comme seule référence.
-   Une lecture du README public actualise l'affichage même si un commit automatique ne redéploie pas Pages.
-   En cas d'échec réseau ou de structure inattendue, conserver la version compilée par Jekyll. */
+/* Ne jamais afficher une ancienne liste : les données sont lues en direct et revérifiées pendant la visite. */
 (() => {
   const markers = [
     '## 🟢 Disponibles sur Google Play',
     '## 🩷 Disponibles sur GitHub',
+    '## 🟠 Disponibles sur itch.io',
     '## ⚫ Calendrier des sorties prévues ou estimées',
     '## 🔵 Développement / non publiés',
     '## 🟤 Applications personnelles',
     '## 🔴 Projets abandonnés',
-    '## Les six statuts'
+    '## Les sept statuts'
   ];
-  const selectors = ['.play .listing', '.github .listing', '.soon .listing', '.dev .listing', '.abandoned .listing'];
+  const selectors = ['.play .listing', '.github .listing', '.itch .listing', '.soon .listing', '.dev .listing', '.abandoned .listing'];
   const source = 'https://raw.githubusercontent.com/mrgamerdu84-ctrl/tikowikoFamily-Downloads/main/README.md';
   function publicSections(md) {
     const lines = md.replace(/\r\n/g, '\n').split('\n');
     const indexes = markers.map(marker => lines.indexOf(marker));
     if(indexes.some((n,i) => n < 0 || (i && n <= indexes[i-1]))) return null;
-    return [0,1,2,3,5].map(i => lines.slice(indexes[i]+1,indexes[i+1]));
+    return [0,1,2,3,4,6].map(i => lines.slice(indexes[i]+1,indexes[i+1]));
   }
   function allowedLink(href,kind){
     try{
@@ -123,6 +83,7 @@ permalink: /
       if(u.protocol !== 'https:' || u.username || u.password) return false;
       if(kind === 0) return u.hostname === 'play.google.com' && u.pathname === '/store/apps/details';
       if(kind === 1) return u.hostname === 'github.com' && /^\/mrgamerdu84-ctrl\/tikowikoFamily-Downloads\/releases\/(download|tag)\//i.test(u.pathname);
+      if(kind === 2) return u.hostname === 'tikowikofamlly.itch.io' && /^\/[a-z0-9][a-z0-9-]*\/?$/.test(u.pathname) && !u.search && !u.hash;
       return false;
     } catch {return false;}
   }
@@ -146,10 +107,10 @@ permalink: /
     for(const raw of lines){
       const line = raw.trim();
       if(!line)continue;
-      if(kind===2 && /^###\s/.test(line)){
+      if(kind===3 && /^###\s/.test(line)){
         const h=document.createElement('h3');h.textContent=line.slice(4).trim();fragment.append(h);ul=null;continue;
       }
-      if(kind===2 && /^>\s/.test(line)){continue;}
+      if(kind===3 && /^>\s/.test(line)){continue;}
       if(/^_Aucun .*_$/.test(line)){
         const p=document.createElement('p');p.textContent=line.slice(1,-1);fragment.append(p);count++;continue;
       }
@@ -162,32 +123,58 @@ permalink: /
       tail=tail.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,(_,label,href)=>{if(allowedLink(href,kind))links.push([label,href]);return '';}).replace(/\s*·\s*$/,'').trim();
       if(tail)li.append(document.createTextNode(tail));
       for(const [label,href] of links){const a=document.createElement('a');a.textContent=label;a.href=href;li.append(a);}
-      if(kind===2 && notes.has(m[2])){const p=document.createElement('p');p.className='notice';p.textContent=notes.get(m[2]);li.append(p);}
+      if(kind===3 && notes.has(m[2])){const p=document.createElement('p');p.className='notice';p.textContent=notes.get(m[2]);li.append(p);}
       ul.append(li);count++;
     }
     return count ? fragment : null;
   }
-  let pending=false;
-  async function refresh(){
-    if(pending)return;
-    const elements=selectors.map(s=>document.querySelector(s));
-    if(elements.some(e=>!e))return;
-    pending=true;
+  const alternate='https://api.github.com/repos/mrgamerdu84-ctrl/tikowikoFamily-Downloads/contents/README.md?ref=main';
+  const state=document.getElementById('catalogue-state'),button=document.getElementById('catalogue-reload');
+  async function getBlocks(url,api){
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
     try{
-      const response=await fetch(source+'?minute='+Math.floor(Date.now()/60000),{cache:'no-store',signal:controller.signal});
-      if(!response.ok) return;
-      const md=await response.text(),sections=publicSections(md);
-      if(!sections)return;
-      const notes=publicNotes(md);
-      const blocks=sections.map((lines,i)=>sectionFragment(lines,i,notes));
-      if(blocks.some(b=>!b))return;
-      elements.forEach((element,i)=>element.replaceChildren(blocks[i]));
-      document.querySelector('.announcement-notes')?.remove();
-    } catch {} finally {clearTimeout(timer);pending=false;}
+      const response=await fetch(url,{cache:'no-store',signal:controller.signal});
+      if(!response.ok) throw new Error('HTTP '+response.status);
+      let md;
+      if(api){
+        const body=await response.json();
+        if(body.encoding!=='base64'||typeof body.content!=='string')throw new Error('Format');
+        md=new TextDecoder('utf-8').decode(Uint8Array.from(atob(body.content.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+      }else md=await response.text();
+      const sections=publicSections(md);
+      if(!sections)throw new Error('Sections');
+      const notes=publicNotes(md),blocks=sections.map((lines,i)=>sectionFragment(lines,i,notes));
+      if(blocks.some(b=>!b))throw new Error('Catalogue');
+      return blocks;
+    }finally{clearTimeout(timer);}
   }
-  refresh();
-  window.addEventListener('pageshow',event=>{if(event.persisted)refresh();});
+  let pending=false,lastStart=0;
+  async function refresh(force=false){
+    if(pending||(!force&&Date.now()-lastStart<5000))return;
+    const elements=selectors.map(s=>document.querySelector(s));
+    if(elements.some(e=>!e))return;
+    pending=true;lastStart=Date.now();button.disabled=true;
+    const nonce=Date.now()+'-'+Math.random().toString(36).slice(2);
+    try{
+      let blocks;
+      try{blocks=await getBlocks(source+'?refresh='+nonce,false);}
+      catch{blocks=await getBlocks(alternate+'&refresh='+nonce,true);}
+      elements.forEach((element,i)=>element.replaceChildren(blocks[i]));
+      state.textContent='Catalogue actualisé à '+new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+    }catch{
+      elements.forEach(element=>{
+        const p=document.createElement('p');p.textContent='Catalogue actuel indisponible. Réessayez.';
+        element.replaceChildren(p);
+      });
+      state.textContent='Vérification impossible. Aucun ancien catalogue affiché.';
+    }finally{pending=false;button.disabled=false;}
+  }
+  button.addEventListener('click',()=>refresh(true));
+  refresh(true);
+  window.addEventListener('pageshow',event=>{if(event.persisted)refresh(true);});
+  window.addEventListener('focus',()=>refresh());
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+  setInterval(()=>{if(!document.hidden)refresh();},45000);
 })();
 </script>
 </body>

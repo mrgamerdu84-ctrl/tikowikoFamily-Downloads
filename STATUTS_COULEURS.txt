@@ -1,8 +1,9 @@
-# Les six statuts du catalogue
+# Les sept statuts du catalogue
 # - 🔵 **Développement / non publié** : développement, correction, test, réflexion, ancien projet indisponible ou en sommeil. APK GitHub privée.
 # - ⚫ **Sortie à venir** : date prévue ou estimée ; aucun téléchargement avant la période annoncée et l’autorisation du créateur.
 # - 🩷 **Disponible sur GitHub** : APK publique uniquement si une Release existe et si le verrou de sortie est levé.
 # - 🟢 **Disponible sur Google Play** : lien Store renseigné ; APK GitHub privée. La disponibilité externe dépend de Google Play.
+# - 🟠 **Disponible sur itch.io** : lien direct vers le jeu public, sans APK publique GitHub.
 # - 🟤 **Usage personnel** : aucune diffusion publique prévue.
 # - 🔴 **Abandonné** : développement arrêté sur décision du créateur ; hors calendrier, APK privée, historique conservé.
 # Anciens statuts internes conservés pour ne pas perdre l’historique ; tous privés.

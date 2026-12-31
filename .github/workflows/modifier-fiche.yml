@@ -28,9 +28,12 @@ on:
           - "Jackpot Sucré Casino"
           - "Jordan Entreprise Demolition City"
           - "L'Attaque des Dieux"
+          - "La course des amis de Tikowiko"
           - "La Ferme aux Poules"
           - "La Jungle de l'Arcade"
           - "La Petite Boulangerie"
+          - "Le Village des Petits Citronniers"
+          - "Mon Cinéma Tikowiko"
           - "My Taxi World"
           - "N-on Jetons"
           - "Planète Sharky"
@@ -43,6 +46,7 @@ on:
           - "Super Winner de la Fortune"
           - "Tapas Fiesta"
           - "Tiko Express"
+          - "Tikowiko 3D"
           - "Tikowiko Agenda Budgétaire"
           - "TikoWiko Anti-virus"
           - "TikoWiko Aviator"
@@ -55,9 +59,18 @@ on:
           - "Tikowiko Music V2"
           - "Tikowiko Music V3"
           - "Tikowiko Security"
+          - "Tikowikoai"
           - "Tikowikoconvertie"
           - "tikoWikoTaxi"
           - "Îlopolis"
+      application_libre:
+        description: "Identifiant exact si le jeu est absent de la liste (sinon laisser vide)"
+        required: false
+        type: string
+      lien_itchio:
+        description: "Lien public itch.io du jeu. Vide = conserver, - = effacer"
+        required: false
+        type: string
       description:
         description: "Description publique (280 caractères max). Vide = conserver, - = effacer"
         required: false
@@ -94,7 +107,8 @@ jobs:
           ref: main
       - name: Modifier la fiche publique
         env:
-          FICHE_APP: ${{ inputs.application }}
+          FICHE_APP: ${{ inputs.application_libre || inputs.application }}
+          FICHE_ITCHIO: ${{ inputs.lien_itchio }}
           FICHE_DESCRIPTION: ${{ inputs.description }}
           FICHE_DATE: ${{ inputs.date_sortie }}
           FICHE_KIND: ${{ inputs.type_date }}

@@ -4,7 +4,7 @@ import os
 import re
 import urllib.request
 from datetime import datetime, timezone
-from catalog_metadata import load_metadata, fields, markdown_text, release_locked, validate_date
+from catalog_metadata import load_metadata, fields, markdown_text, release_locked, validate_date, valid_itchio_url
 from catalog_registry import canonical_key, load_registry, add_record, archived_keys, write_registry
 
 METADATA_ONLY = os.environ.get("CATALOG_METADATA_ONLY") == "1"
@@ -165,7 +165,7 @@ def load_manual_statuses():
             app, color = line.split("|", 1)
             app = canonical_key(app)
             color = color.strip().lower()
-            if app and color in {"purple", "cyan", "yellow", "orange", "blue", "pink", "green", "gray", "brown", "black", "red", "abandoned"}:
+            if app and color in {"purple", "cyan", "yellow", "orange", "blue", "pink", "green", "gray", "brown", "black", "red", "abandoned", "itch"}:
                 selected[app] = color
     return selected
 
@@ -180,6 +180,7 @@ MANUAL_STATUS_META = {
     "pink": ("🩷", "Disponible sur GitHub uniquement", "APK de test disponible uniquement sur GitHub Releases, pas sur Google Play.", "pink"),
     "green": ("🟢", "Disponible / test", "Application déclarée disponible en version de test par le créateur.", "green"),
     "gray": ("⚪", "Stable pour le moment", "Application déclarée stable pour le moment par le créateur.", "gray"),
+    "itch": ("🟠", "Disponible sur itch.io", "Jeu diffusé sur itch.io ; aucun APK GitHub public.", "itch"),
     "brown": ("🟤", "Usage personnel", "Application réservée au créateur ; aucune diffusion publique prévue.", "brown"),
     "black": ("⚫", "Sortie à venir", "Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation.", "black"),
     "abandoned": ("🟧", "Abandonné", "Développement arrêté par décision du créateur ; aucune sortie publique annoncée.", "abandoned"),
@@ -374,18 +375,21 @@ for repo_name, display_name in apps.items():
     # Le calendrier verrouille les APK indépendamment de la couleur.
     entry = APP_METADATA.get(canonical_key(repo_name), {})
     locked = release_locked(entry)
+    itch_url = valid_itchio_url(entry.get("itchio_url", ""))
     is_archived = canonical_key(repo_name) in archived
     # Seul le rose autorise une APK GitHub publique ; le vert renvoie au Store.
     # Les anciens statuts internes restent lisibles mais n’autorisent rien.
     sync_app_release_visibility(repo_name, locked or color_key != "pink")
     if color_key == "abandoned":
         color_icon, progress_label = "🔴", "Abandonné"
-    elif color_key not in ("black", "brown", "pink", "green"):
+    elif color_key not in ("black", "brown", "pink", "green", "itch"):
         color_icon = "🔵"
         if color_key == "gray":
             progress_label = "Non publié · stable"
         elif color_key == "red":
             progress_label = "Non publié · en sommeil" if is_archived else "Non publié · statut à préciser"
+    elif color_key == "itch":
+        color_icon, progress_label = ("🟠", "Disponible sur itch.io") if itch_url and not locked else ("🔵", "itch.io · lien non confirmé")
     elif color_key == "green":
         color_icon, progress_label = ("🟢", "Disponible sur Google Play") if store_info and not locked else ("🔵", "Google Play · accès non confirmé")
     elif color_key == "pink" and (locked or not release or not apk or release.get("draft")):
@@ -413,7 +417,7 @@ for repo_name, display_name in apps.items():
         "manual": manual,
         "progress": progress_label,
         "color_key": color_key,
-        "display_group": {"🔴":"abandoned", "🔵":"blue", "⚫":"black", "🟤":"brown", "🩷":"pink", "🟢":"green"}[color_icon],
+        "display_group": {"🔴":"abandoned", "🔵":"blue", "⚫":"black", "🟤":"brown", "🩷":"pink", "🟢":"green", "🟠":"itch"}[color_icon],
         "updated_ts": ts,
         "store": bool(store_info),
         "store_url": store_info.get("url") if store_info else None,
@@ -451,6 +455,14 @@ for repo_name, display_name in apps.items():
             "downloads": int(apk.get("download_count", 0) or 0) if apk else 0,
             "ready": True,
             "download_blocked": False,
+        })
+    elif color_key == "itch" and itch_url and not locked:
+        rows.append({
+            **base,
+            "date": "—", "size": "itch.io",
+            "download": f"[▶️ Jouer ou télécharger sur itch.io]({itch_url})",
+            "details": "Version externe sur itch.io · APK GitHub privée",
+            "downloads": 0, "ready": True, "download_blocked": False,
         })
     elif color_key == "orange":
         rows.append({
@@ -544,12 +556,12 @@ for repo_name, display_name in apps.items():
 # Mettre en avant : corrections, développement récent, Store, puis stable et indisponible.
 priority = {"cyan": 0, "purple": 1, "yellow": 2, "orange": 3, "blue": 4, "pink": 5, "green": 6, "gray": 7, "black": 8, "brown": 9, "red": 10, "abandoned": 11}
 rows.sort(key=lambda item: (
-    {"green":0,"pink":1,"black":2,"blue":3,"brown":4,"abandoned":5}[item["display_group"]],
+    {"green":0,"pink":1,"itch":2,"black":3,"blue":4,"brown":5,"abandoned":6}[item["display_group"]],
     -item["updated_ts"],
     item["name"].lower(),
 ))
 
-counts = {group: sum(row["display_group"] == group for row in rows) for group in ("green", "pink", "black", "blue", "brown", "abandoned")}
+counts = {group: sum(row["display_group"] == group for row in rows) for group in ("green", "pink", "itch", "black", "blue", "brown", "abandoned")}
 planned_rows = [row for row in rows if row["display_group"] == "black"]
 download_total = sum(row["downloads"] for row in rows)
 
@@ -594,11 +606,11 @@ catalog = [
     '>',
     '> 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.',
     '',
-    f"**{len(rows)} projets référencés · {counts['green']} Google Play · {counts['pink']} GitHub · {counts['black']} sorties à venir · {counts['blue']} non publiés / développement · {counts['brown']} personnels · {counts['abandoned']} abandonnés · {download_total} téléchargements APK**",
+    f"**{len(rows)} projets référencés · {counts['green']} Google Play · {counts['pink']} GitHub · {counts['itch']} itch.io · {counts['black']} sorties à venir · {counts['blue']} non publiés / développement · {counts['brown']} personnels · {counts['abandoned']} abandonnés · {download_total} téléchargements APK**",
     '',
-    "> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.",
+    "> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟠 itch.io · 🟤 Usage personnel · 🔴 Abandonné.",
     '',
-    '> Seuls GitHub et Google Play sont des statuts publics. Les anciens projets indisponibles restent non publiés, sans être déclarés abandonnés automatiquement.',
+    '> GitHub, Google Play et itch.io sont les statuts de disponibilité publique. Les anciens projets indisponibles restent non publiés, sans être déclarés abandonnés automatiquement.',
     '',
     "## 🟢 Disponibles sur Google Play",
     '',
@@ -607,6 +619,10 @@ catalog = [
     "## 🩷 Disponibles sur GitHub",
     '',
     *([f"- **{row['name']}** — {row['progress']} · {row['download']}" for row in rows if row["display_group"] == "pink"] or ["_Aucun projet dans cette catégorie._"]),
+    '',
+    "## 🟠 Disponibles sur itch.io",
+    '',
+    *([f"- **{row['name']}** — {row['progress']} · {row['download']}" for row in rows if row["display_group"] == "itch"] or ["_Aucun projet dans cette catégorie._"]),
     '',
     "## ⚫ Calendrier des sorties prévues ou estimées",
     '',
@@ -626,12 +642,13 @@ catalog = [
     '',
     *([f"- **{row['name']}** — {row['progress']} · {row['download']}" for row in rows if row["display_group"] == "abandoned"] or ["_Aucun projet dans cette catégorie._"]),
     '',
-    '## Les six statuts',
+    '## Les sept statuts',
     '',
     "- 🔵 **Développement / non publié** : développement, correction, test, réflexion, ancien projet indisponible ou en sommeil. APK GitHub privée.",
     "- ⚫ **Sortie à venir** : date prévue ou estimée ; aucun téléchargement avant la période annoncée et l’autorisation du créateur.",
     "- 🩷 **Disponible sur GitHub** : APK publique uniquement si une Release existe et si le verrou de sortie est levé.",
     "- 🟢 **Disponible sur Google Play** : lien Store renseigné ; APK GitHub privée. La disponibilité externe dépend de Google Play.",
+    "- 🟠 **Disponible sur itch.io** : lien direct vers le jeu public, sans APK publique GitHub.",
     "- 🟤 **Usage personnel** : aucune diffusion publique prévue.",
     "- 🔴 **Abandonné** : développement arrêté sur décision du créateur ; hors calendrier, APK privée, historique conservé.",
     '',
@@ -676,6 +693,8 @@ catalog += [
     'Pour réactiver un projet en sommeil ou abandonné, choisir volontairement un autre statut dans **Actions → Changer le statut de plusieurs applications**. Aucune APK supprimée n’est recréée.',
     '',
     'Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Pour retirer une prévision, écrire `annuler` dans le champ date et laisser la description vide. Les jeux sans sortie prévue restent inchangés ; les APK des sorties annulées restent privées. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.',
+    '',
+    'Pour itch.io, renseigner le lien public dans la fiche puis choisir le statut orange. Une sortie annoncée ou personnelle ne montre pas de lien itch.io.',
     '',
     'Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.',
     '',

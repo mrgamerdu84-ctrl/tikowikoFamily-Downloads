@@ -9,6 +9,7 @@ COLORS = {
     "⚫ Noir — Sortie à venir": "black",
     "🩷 Rose — Disponible uniquement sur GitHub": "pink",
     "🟢 Vert — Disponible sur Google Play": "green",
+    "🟠 Orange — Disponible sur itch.io": "itch",
     "🟤 Marron — Usage personnel (réservé au créateur)": "brown",
     "🔴 Rouge — Abandonné": "abandoned",
 }

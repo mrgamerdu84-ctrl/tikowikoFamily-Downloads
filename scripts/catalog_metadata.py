@@ -4,6 +4,7 @@ import html
 import json
 import re
 import unicodedata
+from urllib.parse import urlsplit
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -11,6 +12,20 @@ from pathlib import Path
 FILE = Path("FICHES_APPLICATIONS.json")
 from catalog_registry import canonical_key as key, load_registry, resolve, valid_id
 
+
+def valid_itchio_url(value):
+    """Autorise uniquement une page de jeu du compte public tikowikoFamily."""
+    if not isinstance(value, str):
+        return None
+    try:
+        parts = urlsplit(value.strip())
+        if (parts.scheme == "https" and parts.netloc == "tikowikofamlly.itch.io"
+                and re.fullmatch(r"/[a-z0-9][a-z0-9-]*/?", parts.path)
+                and not parts.query and not parts.fragment):
+            return "https://tikowikofamlly.itch.io" + parts.path.rstrip("/")
+    except ValueError:
+        pass
+    return None
 
 def load_metadata():
     if not FILE.exists():
@@ -147,7 +162,7 @@ def fields(metadata, repo_name):
     )
 
 
-def update(app, description, release_date, kind):
+def update(app, description, release_date, kind, itchio_url=''):
     app = resolve(app, load_registry())
     if not valid_id(app):
         raise ValueError("Sélectionne une application dans la liste.")
@@ -176,13 +191,24 @@ def update(app, description, release_date, kind):
         if not entry.get("sortie"):
             raise ValueError("Renseigne une date avant de choisir son type.")
         entry["type_date"] = kind
-    if not description and not release_date and kind == "conserver":
+    itchio_url = itchio_url.strip()
+    if itchio_url:
+        if itchio_url == "-":
+            entry.pop("itchio_url", None)
+        else:
+            validated = valid_itchio_url(itchio_url)
+            if not validated:
+                raise ValueError("Lien attendu : https://tikowikofamlly.itch.io/nom-du-jeu")
+            entry["itchio_url"] = validated
+    if not description and not release_date and kind == "conserver" and not itchio_url:
         raise ValueError("Renseigne au moins une modification.")
     records[app] = {
         "description": entry.get("description", ""),
         "sortie": entry.get("sortie"),
         "type_date": entry.get("type_date", "indeterminee"),
     }
+    if "itchio_url" in entry:
+        records[app]["itchio_url"] = entry["itchio_url"]
     if "publication_verrouillee" in entry:
         records[app]["publication_verrouillee"] = entry["publication_verrouillee"]
     FILE.write_text(json.dumps(records, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -195,6 +221,6 @@ if __name__ == "__main__":
     parser.add_argument("--kind", choices=["conserver", "estimee", "prevue"], default="conserver")
     args = parser.parse_args()
     try:
-        update(args.app, os.environ.get("FICHE_DESCRIPTION", ""), os.environ.get("FICHE_DATE", ""), args.kind)
+        update(args.app, os.environ.get("FICHE_DESCRIPTION", ""), os.environ.get("FICHE_DATE", ""), args.kind, os.environ.get("FICHE_ITCHIO", ""))
     except (ValueError, TypeError) as error:
         raise SystemExit(str(error))

@@ -1,6 +1,6 @@
 # Statuts manuels choisis par le créateur
 # Format : application|couleur
-# Nouveaux statuts : blue, black, pink, green, brown, abandoned.
+# Nouveaux statuts : blue, black, pink, green, itch, brown, abandoned.
 # Les anciens codes red/cyan/purple/yellow/orange/gray restent privés et affichés en bleu.
 # Changer volontairement le statut depuis Actions.
 #
@@ -54,3 +54,6 @@ tikowikoconvertie|brown
 tikowikointelligent-|brown
 tikowiko-3d|brown
 tikowikoai|abandoned
+la-course-des-amis-de-tikowiko|itch
+le-village-des-petits-citronniers|itch
+mon-cinema-tikowiko|black

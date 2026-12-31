@@ -21,11 +21,11 @@
 >
 > 🆓 **Pour le moment, tous les jeux et applications proposés ici sont gratuits et sans publicité.** Aucun paiement n’est nécessaire actuellement. À l’avenir, certains jeux pourront éventuellement utiliser un système de cœurs ou de crédits à financer pour continuer à jouer, mais ce système n’est pas encore actif.
 
-**49 projets référencés · 1 Google Play · 0 GitHub · 2 sorties à venir · 4 non publiés / développement · 28 personnels · 14 abandonnés · 1 téléchargements APK**
+**52 projets référencés · 1 Google Play · 0 GitHub · 2 itch.io · 3 sorties à venir · 4 non publiés / développement · 28 personnels · 14 abandonnés · 1 téléchargements APK**
 
-> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟤 Usage personnel · 🔴 Abandonné.
+> **Couleurs :** 🔵 Développement / non publié · ⚫ Sortie à venir · 🩷 GitHub · 🟢 Google Play · 🟠 itch.io · 🟤 Usage personnel · 🔴 Abandonné.
 
-> Seuls GitHub et Google Play sont des statuts publics. Les anciens projets indisponibles restent non publiés, sans être déclarés abandonnés automatiquement.
+> GitHub, Google Play et itch.io sont les statuts de disponibilité publique. Les anciens projets indisponibles restent non publiés, sans être déclarés abandonnés automatiquement.
 
 ## 🟢 Disponibles sur Google Play
 
@@ -34,6 +34,11 @@
 ## 🩷 Disponibles sur GitHub
 
 _Aucun projet dans cette catégorie._
+
+## 🟠 Disponibles sur itch.io
+
+- **La course des amis de Tikowiko** — Disponible sur itch.io · [▶️ Jouer ou télécharger sur itch.io](https://tikowikofamlly.itch.io/la-fte-foraine-de-tikowikofamily)
+- **Le Village des Petits Citronniers** — Disponible sur itch.io · [▶️ Jouer ou télécharger sur itch.io](https://tikowikofamlly.itch.io/le-village-des-petits-citronniers)
 
 ## ⚫ Calendrier des sorties prévues ou estimées
 
@@ -44,6 +49,10 @@ _Aucun projet dans cette catégorie._
 
 - ⚫ Sortie à venir **BETA retro-city-gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
 - ⚫ Sortie à venir **Retro City Gang** — Estimée en 2028 — date à préciser · 🔒 Non téléchargeable
+
+### Année à déterminer
+
+- ⚫ Sortie à venir **Mon Cinéma Tikowiko** — À déterminer · 🔒 Non téléchargeable
 
 ## 🔵 Développement / non publiés
 
@@ -100,12 +109,13 @@ _Aucun projet dans cette catégorie._
 - **TikoWiko Anti-virus** — Abandonné · 🔒 Indisponible · développement abandonné
 - **Tikowikoai** — Abandonné · 🔒 Indisponible · développement abandonné
 
-## Les six statuts
+## Les sept statuts
 
 - 🔵 **Développement / non publié** : développement, correction, test, réflexion, ancien projet indisponible ou en sommeil. APK GitHub privée.
 - ⚫ **Sortie à venir** : date prévue ou estimée ; aucun téléchargement avant la période annoncée et l’autorisation du créateur.
 - 🩷 **Disponible sur GitHub** : APK publique uniquement si une Release existe et si le verrou de sortie est levé.
 - 🟢 **Disponible sur Google Play** : lien Store renseigné ; APK GitHub privée. La disponibilité externe dépend de Google Play.
+- 🟠 **Disponible sur itch.io** : lien direct vers le jeu public, sans APK publique GitHub.
 - 🟤 **Usage personnel** : aucune diffusion publique prévue.
 - 🔴 **Abandonné** : développement arrêté sur décision du créateur ; hors calendrier, APK privée, historique conservé.
 
@@ -116,8 +126,11 @@ _Aucun projet dans cette catégorie._
 | Application | Statut | Description | Sortie prévisionnelle | Pourquoi cette couleur ? | Mise à jour | Taille | Téléchargements | Télécharger | Détails |
 |---|---|---|---|---|---:|---:|---:|---|---|
 | 🎮 **La Jungle de l'Arcade**<br><code>la-jungle-de-l-arcade</code> | 🟢 Disponible sur Google Play | Jeu d’arcade et d’aventure dans la jungle, avec des animaux et des mini-jeux. | À déterminer | Application déclarée disponible en version de test par le créateur. Dernière mise à jour il y a 19 jour(s). | 11/12/2026 | 43.0 Mo | 1 | [▶️ Ouvrir sur Google Play](https://play.google.com/store/apps/details?id=com.planete.sharky.game) | Version sur le Store · APK GitHub privée |
+| 🎮 **La course des amis de Tikowiko**<br><code>la-course-des-amis-de-tikowiko</code> | 🟠 Disponible sur itch.io | Courses d’animaux et fête foraine : à jouer sur itch.io. | À déterminer | Jeu diffusé sur itch.io ; aucun APK GitHub public. | — | itch.io | 0 | [▶️ Jouer ou télécharger sur itch.io](https://tikowikofamlly.itch.io/la-fte-foraine-de-tikowikofamily) | Version externe sur itch.io · APK GitHub privée |
+| 🎮 **Le Village des Petits Citronniers**<br><code>le-village-des-petits-citronniers</code> | 🟠 Disponible sur itch.io | Construis et fais grandir un village de fruits. Jeu évolutif disponible sur itch.io. | À déterminer | Jeu diffusé sur itch.io ; aucun APK GitHub public. | — | itch.io | 0 | [▶️ Jouer ou télécharger sur itch.io](https://tikowikofamlly.itch.io/le-village-des-petits-citronniers) | Version externe sur itch.io · APK GitHub privée |
 | 🎮 **Retro City Gang**<br><code>retro-city-gang</code> | ⚫ Sortie à venir | retard sur le jeu repousser 2028 | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **BETA retro-city-gang**<br><code>beta-retro-city-gang</code> | ⚫ Sortie à venir | j'ai repoussé à 2028 car trop de projets en cours | Estimée en 2028 — date à préciser | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | 28/11/2026 | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
+| 🎮 **Mon Cinéma Tikowiko**<br><code>mon-cinema-tikowiko</code> | ⚫ Sortie à venir | Un jeu de gestion de cinéma en préparation. Sortie prévue ultérieurement. | À déterminer | Sortie annoncée ou estimée ; APK réservée au créateur jusqu’à validation. | — | — | 0 | 🔒 Sortie verrouillée · aucun téléchargement public | 📅 Disponible uniquement après la période annoncée et l’autorisation du créateur |
 | 🎮 **Histoire pour Enfants**<br><code>histoire-pour-enfants</code> | 🔵 Non publié · statut à préciser | Bibliothèque d’histoires et de comptines pour enfants avec un univers de hibou conteur. | À déterminer | Application déclarée indisponible par le créateur. | 26/10/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **Tikowiko City Builder**<br><code>tikowikocitybulder</code> | 🔵 Non publié · statut à préciser | Jeu de construction et d’aménagement urbain. | À déterminer | Application déclarée indisponible par le créateur. | 27/09/2026 | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
 | 🎮 **L'Attaque des Dieux**<br><code>l-attaque-des-dieux</code> | 🔵 Non publié · statut à préciser | Projet de jeu d’action sur le thème des dieux et de la mythologie. | À déterminer | Application déclarée indisponible par le créateur. | — | — | 0 | 🔒 APK indisponible | ⛔ Indisponible |
@@ -191,6 +204,8 @@ Le Builder détecte régulièrement les projets anciens et nouveaux, même sans 
 Pour réactiver un projet en sommeil ou abandonné, choisir volontairement un autre statut dans **Actions → Changer le statut de plusieurs applications**. Aucune APK supprimée n’est recréée.
 
 Pour annoncer une sortie, utiliser **Actions → Planifier une sortie** et sélectionner jusqu’à sept jeux partageant la même date. Pour retirer une prévision, écrire `annuler` dans le champ date et laisser la description vide. Les jeux sans sortie prévue restent inchangés ; les APK des sorties annulées restent privées. Année seule (ex. 2027), mois ou date précise : aucune date exacte n’est inventée. Pour ouvrir le téléchargement, utiliser **Autoriser une sortie planifiée** après le début de la période annoncée.
+
+Pour itch.io, renseigner le lien public dans la fiche puis choisir le statut orange. Une sortie annoncée ou personnelle ne montre pas de lien itch.io.
 
 Le créateur peut modifier une description ou une date via **Actions → Modifier la fiche d’une application → Run workflow**. Une fiche est indépendante du statut et ne publie aucune APK.
 
